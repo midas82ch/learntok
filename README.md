@@ -39,6 +39,15 @@ Wenn die Lernenden selbständiger werden, kann er seine Hilfe schrittweise reduz
 
 Offen ist, wer entscheidet, wann der Coach von sich aus aktiv wird.
 
+## Gedächtnis des Lernpartners
+
+Der Lernpartner merkt sich über Sitzungen hinweg ausschliesslich, welche
+Lernstrategien Jugendliche ausprobiert haben und wie hilfreich diese für sie
+waren. In späteren Sitzungen greift er diese Erfahrungen wieder auf.
+
+Jugendliche sehen beim Speichern, welche Angaben der Lernpartner übernimmt.
+Sie können jederzeit alle gespeicherten Einträge in verständlicher Sprache einsehen.
+
 ## Erster Anwendungsfall (LT-001)
 
 Wie findet ein Kind bei den Hausaufgaben selbst einen Einstieg, wenn zu Hause
