@@ -38,7 +38,7 @@ Dependencies: keine
 
 #### Results
 
-[Konzept](../../paedagogik/konzept.md), [vier Methodenprofile](../../paedagogik/methoden.md) und [19 Quellen](../../paedagogik/evidenz.md) dokumentiert. M01 und M02 für fiktive Fälle vorgeschlagen. Freigabe für Jugendliche offen.
+[Konzept](../../paedagogik/konzept.md), [zehn Methodenprofile](../../paedagogik/methoden.md) und [30 Quellen](../../paedagogik/evidenz.md) dokumentiert. M01 und M02 für fiktive Fälle vorgeschlagen. M05–M10 ergänzen sechs Bereiche der Selbständigkeit. Als nächste fiktive Fälle sind M08 und M10 priorisiert. Freigabe für Jugendliche offen.
 
 ### Task 2: Prüfung und Nachweis
 Status: PENDING

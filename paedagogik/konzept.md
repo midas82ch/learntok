@@ -1,6 +1,6 @@
 # Pädagogisches Konzept für LearnTok
 
-**Fassung 1 · 20. Dezember 2026 · Grundlage für den Pilot mit 12- bis 16-Jährigen**
+**Fassung 2 · 20. Dezember 2026 · Grundlage für den Pilot mit 12- bis 16-Jährigen**
 
 > «Ich brauche LearnTok nicht mehr, weil ich meine eigene Lernstrategie gefunden habe.»
 
@@ -133,6 +133,23 @@ Danach sind Chat, Dateien, Audio und Arbeitskopien an allen beteiligten Speicher
 
 **Entscheidungen nach dem Pilot.** Wenn Jugendliche hauptsächlich im Dialog gut abschneiden, früher Hilfen zurücknehmen und erneut prüfen. Wenn Teilnehmende mit geringer Lesesicherheit den Einstieg verfehlen, die Zugangsform ändern. Bei gelieferter Fachlösung, ungeprüfter Methode, unbestätigter Erinnerung oder verbliebenen Rohdaten den betroffenen Ablauf vor weiteren Einsätzen korrigieren und erneut prüfen. Erst für eine grössere Untersuchung mit Vergleichsgruppe lässt sich die Frage nach einem ursächlichen Beitrag stellen.
 
-## 8. Voraussetzung für die erste Erprobung
+## 8. Wie die erweiterten Methoden zusammenwirken
+
+Der Peer richtet sich nach dem konkreten Hindernis. Die sechs zusätzlichen Methoden sind Alternativen. Sie bilden keine Pflichtabfolge. [Auswahl und Grenzen von M05 bis M10](methoden.md#selbständigkeit-in-alltag-ausbildung-und-freizeit)
+
+**Beispiel aus der Lehre.** «Am Freitag soll ich meine erste Teamsitzung leiten. Ich weiss nicht, ob ich das kann.» Der Peer fragt «Was beschäftigt dich daran am meisten?» Je nach Antwort ergibt sich ein anderer Einstieg.
+
+| Antwort | Passende Erprobung nach Freigabe | Was die Person selbst leistet |
+|---|---|---|
+| «Ich weiss nicht, was bis dann fertig sein muss.» | M05 · Planung | Eine Voraussetzung erkennen und einen eigenen Schritt terminieren. |
+| «Ich weiss nicht, ob ich beim Üben mit Stichworten besser zurechtkomme.» | M06 · Vergleich | Zwei eigene Versuche vergleichbar machen und Zweifel am Ergebnis benennen. |
+| «Im Einführungsvideo geht alles zu schnell.» | M07 · Abschnitte | Eine sinnvolle Stelle zum Anhalten und Weitergehen finden. |
+| «Ich könnte die Sitzung allein oder zu zweit leiten.» | M08 · Entscheiden | Eigene Kriterien abwägen und eine Wahl begründen. |
+| «Vor allen anzufangen traue ich mir nicht zu.» | M09 · Selbstwirksamkeit | Den Anfang im eigenen Rahmen erproben und die Erwartung überprüfen. |
+| «Das erinnert mich an die letzte Vereinsversammlung und einen Vortrag.» | M10 · Transfer | Eine Gemeinsamkeit und eine Grenze der Übertragbarkeit benennen. |
+
+**Priorität für die nächste Erprobung.** M08 prüft, ob die Entscheidung bei der Person bleibt. M10 prüft, ob sie aus Erfahrungen ein übertragbares Prinzip ableiten kann. Beide ergänzen M01 und M02 für fiktive Dialogtests. Im späteren Praxistest zuerst einen neuen Fall ohne Hilfe beobachten. Erst danach darf der Peer einen Vergleich anregen. Ein weiterer, bislang unbekannter Fall ist nötig, um selbständige Anwendung nach diesem Training zu beobachten.
+
+## 9. Voraussetzung für die erste Erprobung
 
 Zuerst die fiktiven Fälle und Gegenbeispiele aus dem [Katalog](methoden.md) durchspielen. Vor einem Pilot mit Jugendlichen sind Methodenfreigabe, verantwortliche Person, altersgerechte Information und Einwilligung, Umgang mit sensiblen Anliegen und technische Löschprüfung offen. Die Umsetzung ist in [LT-001 bis LT-010](../requirements/README.md) gegliedert. Dieses Konzept liefert die pädagogische Grundlage für LT-003 und die Dialogprüfung.
