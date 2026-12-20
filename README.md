@@ -26,6 +26,12 @@ bis 20 Jahre einzubeziehen.
 
 Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brauchen.
 
+## Erster Kontakt
+
+Die Lernenden starten direkt mit ihrem aktuellen Lernanliegen.
+Der Lernpartner fragt im Gespräch nach bisherigen Erfahrungen, soweit
+sie für dieses Anliegen hilfreich sind.
+
 ## Rolle des Lerncoaches
 
 Der Coach verhält sich wie ein Peer, also ein gleichwertiger Lernpartner.
