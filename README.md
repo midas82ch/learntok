@@ -2,6 +2,8 @@
 
 [Priorisierte Anforderungen, MVP-Vorschlag und offene Entscheidungen](requirements/README.md)
 
+[Pädagogisches Konzept](paedagogik/konzept.md) · [Methodenkatalog](paedagogik/methoden.md) · [Forschungsgrundlage](paedagogik/evidenz.md)
+
 ## Leitprinzip
 
 **Der Kern von LearnTok ist die Befähigung zur Selbständigkeit.**

@@ -16,7 +16,7 @@ Ein Jugendlicher findet mit LearnTok eine eigene Strategie. Bei einer neuen Hera
 |---|---|---|---|---|
 | [LT-001](01_pending/20261220_0807-hausaufgaben-einstieg.md) | Einen eigenen Einstieg finden | MVP | LT-003 | F4–8, F11–14 |
 | [LT-002](01_pending/20261220_1222-zugang.md) | Kostenlos und anonym starten | MVP | keine | F1, F3, F5, F21–22 |
-| [LT-003](01_pending/20261220_1222-methodenkatalog.md) | Lernmethoden nachvollziehbar auswählen | MVP | keine | F11, F25–26 |
+| [LT-003](02_in_progress/20261220_1222-methodenkatalog.md) | Lernmethoden nachvollziehbar auswählen | MVP | keine | F11, F25–26 |
 | [LT-004](01_pending/20261220_1222-reflexion.md) | Motivation und Strategie reflektieren | MVP | LT-001 | F6, F7, F16–17, F28 |
 | [LT-005](01_pending/20261220_1222-lerngedaechtnis.md) | Eigene Strategien wiederverwenden | MVP | LT-004 | F8–10, F15, F23–24 |
 | [LT-006](01_pending/20261220_1222-sitzungsende.md) | Sitzungsdaten löschen | MVP | LT-005 | F8–9, F15, F24 |
@@ -25,7 +25,7 @@ Ein Jugendlicher findet mit LearnTok eine eigene Strategie. Bei einer neuen Hera
 | [LT-009](01_pending/20261220_1222-geraetewechsel.md) | Strategien freiwillig mitnehmen | Später | LT-005, LT-006 | F21–24 |
 | [LT-010](01_pending/20261220_1222-rueckblick.md) | Fortschritt gelegentlich reflektieren | Später | LT-004, LT-005 | F6, F18 |
 
-F2 und F28 betreffen die Wirkung des gesamten Projekts. F27 prägt alle Dialoge. Erkenntnisse zur KI-Kompetenz (F10) sind ein möglicher Nebeneffekt. Alle zehn Einträge sind offen. Die Aufwände beziehen sich auf einzelne Arbeitspakete. Für die integrierte App, Fachprüfung und Pilotbegleitung fehlt noch eine belastbare Schätzung.
+F2 und F28 betreffen die Wirkung des gesamten Projekts. F27 prägt alle Dialoge. Erkenntnisse zur KI-Kompetenz (F10) sind ein möglicher Nebeneffekt. LT-003 ist in Arbeit. Die [pädagogische Grundlage](../paedagogik/konzept.md) liegt vor. Die übrigen neun Einträge sind geplant. Die Aufwände beziehen sich auf einzelne Arbeitspakete. Für die integrierte App, Fachprüfung und Pilotbegleitung fehlt noch eine belastbare Schätzung.
 
 ## Erster Praxistest · Von der Schule in die Freizeit
 

@@ -1,8 +1,8 @@
 # Requirement: methodenkatalog
-Status: PENDING
+Status: IN_PROGRESS
 Created: 20261220_1222 UTC
 Estimated Time: 4–8 h
-Actual Time: 0 h
+Actual Time: ca. 0,1 h (Schätzung)
 
 ## LT-003 · Lernmethoden nachvollziehbar auswählen
 
@@ -13,7 +13,7 @@ Grobe Planungsschätzung für die beiden Aufgaben.
 
 ## Acceptance Criteria
 
-- [ ] LT-003.1 · Für jede Methode aus eigener KI-gestützter Recherche sind Quelle, Zielgruppe, Einsatzgrenzen und Freigabestatus dokumentiert. Für den Pilot sind mindestens zwei unterschiedliche Methoden als Vorschlag vorgesehen.
+- [x] LT-003.1 · Für jede Methode aus eigener KI-gestützter Recherche sind Quelle, Zielgruppe, Einsatzgrenzen und Freigabestatus dokumentiert. Für den Pilot sind mindestens zwei unterschiedliche Methoden als Vorschlag vorgesehen.
 - [ ] LT-003.2 · Jede Empfehlung ist einem freigegebenen Eintrag zuordenbar. Bei leerem Katalog, fehlender Passung oder gesperrtem Eintrag fragt der Peer nach eigenen Erfahrungen und erfindet keine Methode.
 
 ## Dependencies
@@ -27,18 +27,18 @@ Studien an Erwachsenen lassen sich nur bedingt übertragen. Altersbezug je Quell
 ## Tasks
 
 ### Task 1: Vorbereitung
-Status: PENDING
+Status: SUCCEED
 Estimate: 2–4 h
-Actual: 0 min
+Actual: ca. 6 min (Schätzung)
 Dependencies: keine
 
 #### Implementation
 
-- [ ] Literatur sichten und Pilotmethoden dokumentieren.
+- [x] Literatur sichten und Pilotmethoden dokumentieren.
 
 #### Results
 
-Offen. Entwurf ausstehend.
+[Konzept](../../paedagogik/konzept.md), [vier Methodenprofile](../../paedagogik/methoden.md) und [19 Quellen](../../paedagogik/evidenz.md) dokumentiert. M01 und M02 für fiktive Fälle vorgeschlagen. Freigabe für Jugendliche offen.
 
 ### Task 2: Prüfung und Nachweis
 Status: PENDING
@@ -52,12 +52,12 @@ Dependencies: Task 1
 
 #### Results
 
-Offen. Quellenbeleg und Zuordnung je Beispiel, Gegenprobe ohne freigegebenen Treffer.
+Gegenproben im Katalog spezifiziert. Technischer Filter und Ausführung aller Prüffälle ausstehend. Es gibt noch keine ausführbare App.
 
 ## Task Summary
 
-PENDING: 2 tasks
+PENDING: 1 task
 IN_PROGRESS: 0 tasks
-SUCCEED: 0 tasks
+SUCCEED: 1 task
 FAILED: 0 tasks
-PROGRESS: 0%
+PROGRESS: 50%
