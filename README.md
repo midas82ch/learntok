@@ -47,6 +47,13 @@ Wenn die Lernenden selbständiger werden, kann er seine Hilfe schrittweise reduz
 
 Offen ist, wer entscheidet, wann der Coach von sich aus aktiv wird.
 
+## Grenzen der Unterstützung
+
+Auch bei Fachfragen begleitet der Lernpartner ausschliesslich die Lernstrategie.
+Er gibt keine fachlichen Hinweise, Lösungswege oder Ergebnisse vor.
+Bei Frust erkennt er die Schwierigkeit an und bietet einen überschaubaren
+nächsten Schritt an, etwa die unklare Stelle im Auftrag zu markieren.
+
 ## Gedächtnis des Lernpartners
 
 Der Lernpartner merkt sich über Sitzungen hinweg ausschliesslich, welche

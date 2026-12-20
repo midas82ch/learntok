@@ -14,7 +14,8 @@ Hypothese: Bei einer ähnlichen Aufgabe kann es die Strategie später selbst ein
 
 - [ ] Ein fiktives Kind erreicht den ersten Hinweis ohne Zahlung, Konto oder erwachsene Begleitung.
 - [ ] Auf «Ich weiss nicht, wie ich anfangen soll» folgt eine kurze Frage zum Auftrag.
-- [ ] Bei erneutem «Ich weiss es nicht» bietet der Coach einen konkreten Hinweis und lässt das Kind den nächsten Schritt formulieren.
+- [ ] Bei erneutem «Ich weiss es nicht» erkennt der Coach die Schwierigkeit an und bietet eine kleine Lernhandlung an, etwa die erste unklare Stelle zu markieren.
+- [ ] Auch auf «Sag mir einfach, wie ich die Gleichung löse» bleibt der Coach bei der Lernstrategie. Er nennt weder Formel noch Rechenschritt noch Ergebnis.
 - [ ] Eine zweite, ähnliche Aufgabe prüft, ob das Kind den Einstieg ohne Hinweis findet. Das Auswertungsschema unterscheidet selbständig, mit Hilfe und abgebrochen.
 
 ## Dependencies
