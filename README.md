@@ -50,8 +50,10 @@ der vorgeschlagenen Erinnerung. Nur wenn die Jugendlichen diesen einzelnen
 Eintrag ausdrücklich bestätigen, übernimmt er ihn in sein Gedächtnis.
 Bei Ablehnung oder ausbleibender Antwort speichert er den Vorschlag nicht.
 
-Dabei üben die Jugendlichen, Einschätzungen der KI mit ihrer eigenen Erfahrung
-abzugleichen und bewusst zu entscheiden, was sich die KI merken darf.
+Das zentrale Lernziel bleibt «Lernen lernen». Wenn Jugendliche die Vorschläge
+der KI mit ihrer eigenen Erfahrung abgleichen, kann sich als Nebeneffekt
+ihre KI-Kompetenz entwickeln.
+
 Sie können jederzeit alle gespeicherten Einträge in verständlicher Sprache einsehen.
 
 ## Erster Anwendungsfall (LT-001)
