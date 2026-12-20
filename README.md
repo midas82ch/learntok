@@ -45,7 +45,13 @@ Der Lernpartner merkt sich über Sitzungen hinweg ausschliesslich, welche
 Lernstrategien Jugendliche ausprobiert haben und wie hilfreich diese für sie
 waren. In späteren Sitzungen greift er diese Erfahrungen wieder auf.
 
-Jugendliche sehen beim Speichern, welche Angaben der Lernpartner übernimmt.
+Vor jeder dauerhaften Speicherung zeigt der Lernpartner den genauen Wortlaut
+der vorgeschlagenen Erinnerung. Nur wenn die Jugendlichen diesen einzelnen
+Eintrag ausdrücklich bestätigen, übernimmt er ihn in sein Gedächtnis.
+Bei Ablehnung oder ausbleibender Antwort speichert er den Vorschlag nicht.
+
+Dabei üben die Jugendlichen, Einschätzungen der KI mit ihrer eigenen Erfahrung
+abzugleichen und bewusst zu entscheiden, was sich die KI merken darf.
 Sie können jederzeit alle gespeicherten Einträge in verständlicher Sprache einsehen.
 
 ## Erster Anwendungsfall (LT-001)
