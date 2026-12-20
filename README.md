@@ -47,6 +47,13 @@ Wenn die Lernenden selbständiger werden, kann er seine Hilfe schrittweise reduz
 
 Offen ist, wer entscheidet, wann der Coach von sich aus aktiv wird.
 
+## Fehlende Motivation
+
+Wenn die Motivation fehlt, erkundet der Lernpartner zuerst gemeinsam mit den
+Jugendlichen, was ihnen das Lernen gerade schwer macht. Mit der Zeit sollen
+sie solche Hindernisse selbst erkennen und einen passenden nächsten Schritt
+wählen können.
+
 ## Grenzen der Unterstützung
 
 Auch bei Fachfragen begleitet der Lernpartner ausschliesslich die Lernstrategie.
