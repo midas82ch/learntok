@@ -75,6 +75,13 @@ ihre KI-Kompetenz entwickeln.
 
 Sie können jederzeit alle gespeicherten Einträge in verständlicher Sprache einsehen.
 
+## Eltern und Lehrpersonen
+
+Eltern und Lehrpersonen erhalten keinen eigenen Zugang zur Lernbegleitung.
+Die Jugendlichen entscheiden selbst, ob und welche einzelnen Erkenntnisse sie
+ausserhalb der App mit ihnen teilen. LearnTok bietet dafür keine integrierte
+Freigabefunktion.
+
 ## Erster Anwendungsfall (LT-001)
 
 Wie findet ein Kind bei den Hausaufgaben selbst einen Einstieg, wenn zu Hause
