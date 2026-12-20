@@ -20,6 +20,11 @@ Hypothese: Bei einer ähnlichen Aufgabe kann es die Strategie später selbst ein
 - [ ] Wenn die lernende Person nach mehreren Versuchen weiterhin feststeckt, hilft der Coach ihr, eine Frage für eine Lehrperson oder jemanden aus der Klasse zu formulieren. Die Frage benennt den bisherigen Versuch und die konkrete Schwierigkeit.
 - [ ] Eine zweite, ähnliche Aufgabe prüft, ob das Kind den Einstieg ohne Hinweis findet. Das Auswertungsschema unterscheidet selbständig, mit Hilfe und abgebrochen.
 
+- [ ] Bei einer deutschen Aufgabe kann die lernende Person auf Albanisch beginnen und während der Sitzung auf Deutsch wechseln. Der Coach knüpft in der gewählten Sprache an den bisherigen Versuch an und bleibt bei der Lernstrategie.
+
+Prüfnachweis zur Sprachwahl (offen): Einen fiktiven Dialog vor und nach dem
+Sprachwechsel dokumentieren und auf Sprachwahl, Kontext und Lösungshinweise prüfen.
+
 ## Dependencies
 
 Keine technische Vorarbeit. Der Entwurf verwendet fiktive Aufgaben.

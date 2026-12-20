@@ -61,6 +61,12 @@ Dokumente hochladen. Sie können diese Möglichkeiten kombinieren, etwa eine
 Aufgabe fotografieren und mündlich erklären, wo sie feststecken.
 Der Lernpartner nutzt die Materialien ausschliesslich zur Wahl einer Lernstrategie.
 
+### Mehrsprachigkeit
+
+Lernende wählen die Sprache der Begleitung unabhängig von der Sprache der
+Aufgabe. Sie können während der Sitzung wechseln und am gleichen Punkt
+weiterarbeiten. LearnTok soll möglichst viele Sprachen unterstützen.
+
 ## Grenzen der Unterstützung
 
 Auch bei Fachfragen begleitet der Lernpartner ausschliesslich die Lernstrategie.
