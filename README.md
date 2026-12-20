@@ -17,8 +17,14 @@ eigene Hausaufgabe einbringen. Weder LearnTok noch Dritte geben ihm dafür
 Lerninhalte vor. Der Coach hilft dem Kind, eine Lernstrategie auszuprobieren
 und zu beurteilen, ob sie ihm hilft.
 
-Offen ist, welche Fähigkeiten das Kind dafür braucht und ab welchem Alter
-es den Coach selbständig nutzen kann.
+## Zielgruppe
+
+LearnTok richtet sich an 12- bis 20-Jährige. Im Mittelpunkt stehen Jugendliche
+der Sekundarstufe I (12 bis 16 Jahre). Als mögliche Etappierung prüfen wir,
+zuerst mit dieser Gruppe zu starten und später Jugendliche und junge Erwachsene
+bis 20 Jahre einzubeziehen.
+
+Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brauchen.
 
 ## Erster Anwendungsfall (LT-001)
 
