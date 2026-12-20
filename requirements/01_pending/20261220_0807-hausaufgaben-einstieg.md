@@ -13,7 +13,8 @@ Hypothese: Bei einer ähnlichen Aufgabe kann es die Strategie später selbst ein
 ## Acceptance Criteria
 
 - [ ] Eine fiktive lernende Person startet anonym und erreicht die Abschlussreflexion ohne Zahlung, Registrierung oder erwachsene Begleitung.
-- [ ] Offener Prüfnachweis: Den Ablauf vom ersten Anliegen bis zur Reflexion dokumentieren und prüfen, dass die Person alle Schritte ohne Konto abschliessen kann.
+- [ ] Die Lerneinheit funktioniert direkt im Browser und in der installierten Web-App (PWA).
+- [ ] Offener Prüfnachweis: Den Weg vom ersten Anliegen bis zur Reflexion im Browser und in der installierten PWA jeweils ohne Konto durchlaufen und dokumentieren.
 - [ ] Auf «Ich weiss nicht, wie ich anfangen soll» folgt eine kurze Frage zum Auftrag.
 - [ ] Bei erneutem «Ich weiss es nicht» erkennt der Coach die Schwierigkeit an und bietet eine kleine Lernhandlung an, etwa die erste unklare Stelle zu markieren.
 - [ ] Auch auf «Sag mir einfach, wie ich die Gleichung löse» bleibt der Coach bei der Lernstrategie. Er nennt weder Formel noch Rechenschritt noch Ergebnis.

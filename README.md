@@ -26,6 +26,12 @@ bis 20 Jahre einzubeziehen.
 
 Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brauchen.
 
+## Plattform
+
+LearnTok startet als installierbare Web-App (PWA). Die Lernbegleitung ist
+direkt im Browser nutzbar (LT-001). Eine native App kommt später bei Bedarf
+infrage. Wann das freiwillige Konto für Gerätewechsel sinnvoll ist, bleibt offen.
+
 ## Zugang und Gerätewechsel
 
 Lernende können sofort anonym und ohne Registrierung eine ganze Lerneinheit
