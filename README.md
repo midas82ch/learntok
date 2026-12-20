@@ -59,6 +59,8 @@ Fehlt eine passende Methode, gibt der Lernpartner keine Methodenempfehlung ab.
 ## Rolle des Lerncoaches
 
 Der Coach verhält sich wie ein Peer, also ein gleichwertiger Lernpartner.
+Auch die Gestaltung und Bedienung der App sollen sich für Jugendliche
+wie ein Gespräch auf Augenhöhe anfühlen.
 Um passende Lernstrategien zu finden, stellt er zu Beginn gezielte Fragen.
 Die Lernenden beschreiben, was sie erreichen möchten und was ihnen bisher
 geholfen hat. Ihre Antworten geben die Richtung für Vorschläge des Coaches vor.
