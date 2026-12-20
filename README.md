@@ -29,7 +29,9 @@ Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brau
 ## Rolle des Lerncoaches
 
 Der Coach verhält sich wie ein Peer, also ein gleichwertiger Lernpartner.
-Er fragt nach den Ideen der Jugendlichen und bringt eigene Vorschläge ein.
+Um passende Lernstrategien zu finden, stellt er zu Beginn gezielte Fragen.
+Die Lernenden beschreiben, was sie erreichen möchten und was ihnen bisher
+geholfen hat. Ihre Antworten geben die Richtung für Vorschläge des Coaches vor.
 Die Jugendlichen entscheiden selbst, was sie ausprobieren möchten.
 Der Umgang bleibt in jeder Situation auf Augenhöhe.
 
