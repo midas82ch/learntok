@@ -46,6 +46,13 @@ Die Lernenden starten direkt mit ihrem aktuellen Lernanliegen.
 Der Lernpartner fragt im Gespräch nach bisherigen Erfahrungen, soweit
 sie für dieses Anliegen hilfreich sind.
 
+## Pädagogische Wissensgrundlage
+
+Der Lernpartner bezieht sein Wissen über Lernstrategien ausschliesslich aus
+einem kuratierten, wissenschaftlich fundierten Methodenkatalog. Jede Empfehlung
+muss auf einen freigegebenen Eintrag mit wissenschaftlicher Quelle zurückgehen.
+Fehlt eine passende Methode, gibt der Lernpartner keine Methodenempfehlung ab.
+
 ## Rolle des Lerncoaches
 
 Der Coach verhält sich wie ein Peer, also ein gleichwertiger Lernpartner.

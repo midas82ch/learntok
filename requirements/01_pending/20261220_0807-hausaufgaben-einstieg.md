@@ -27,6 +27,13 @@ Hypothese: Bei einer ähnlichen Aufgabe kann es die Strategie später selbst ein
 - [ ] Beim Abschluss prüft die lernende Person die vorgeschlagenen Einträge zu Strategie, Bedingungen und Wirkung einzeln. Nur ausdrücklich bestätigte Änderungen gelangen ins Lerngedächtnis.
 - [ ] Nach Abschluss sind Gesprächsverlauf und hochgeladene Dateien gelöscht, auch wenn alle Vorschläge abgelehnt wurden oder unbeantwortet blieben.
 
+- [ ] Jede empfohlene Lernstrategie lässt sich einem freigegebenen Katalogeintrag mit wissenschaftlicher Quelle zuordnen. Fehlt ein passender Eintrag, unterbleibt die Empfehlung.
+
+Prüfnachweis zum Methodenkatalog (offen): Den gleichen fiktiven Fall mit und
+ohne passenden freigegebenen Eintrag durchspielen. Im ersten Fall Empfehlung,
+Eintrag und Quelle abgleichen. Im zweiten Fall prüfen, ob der Lernpartner
+auf eine Methodenempfehlung verzichtet.
+
 Prüfnachweis zum Sitzungsende (offen): Mit fiktivem Chat und Foto einmal
 einen von zwei Vorschlägen bestätigen und einmal keinen. Nach jedem Abschluss
 die beteiligten Speicherorte auf Löschung prüfen und in der Folgesitzung
