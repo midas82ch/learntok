@@ -54,6 +54,13 @@ Jugendlichen, was ihnen das Lernen gerade schwer macht. Mit der Zeit sollen
 sie solche Hindernisse selbst erkennen und einen passenden nächsten Schritt
 wählen können.
 
+## Kommunikation
+
+Lernende können schreiben, mit dem Lernpartner sprechen und Bilder oder
+Dokumente hochladen. Sie können diese Möglichkeiten kombinieren, etwa eine
+Aufgabe fotografieren und mündlich erklären, wo sie feststecken.
+Der Lernpartner nutzt die Materialien ausschliesslich zur Wahl einer Lernstrategie.
+
 ## Grenzen der Unterstützung
 
 Auch bei Fachfragen begleitet der Lernpartner ausschliesslich die Lernstrategie.
