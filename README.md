@@ -35,9 +35,10 @@ infrage. Wann das freiwillige Konto für Gerätewechsel sinnvoll ist, bleibt off
 ## Zugang und Gerätewechsel
 
 Lernende können sofort anonym und ohne Registrierung eine ganze Lerneinheit
-abschliessen (LT-001). Langfristig soll ein freiwilliges Konto ermöglichen,
-ausdrücklich bestätigte Erinnerungen zu Lernstrategien nach einem Gerätewechsel
-weiter zu nutzen.
+abschliessen (LT-001). LearnTok speichert ausdrücklich bestätigte Erinnerungen
+zu Lernstrategien standardmässig nur auf dem Gerät. Für einen Gerätewechsel
+können Lernende künftig die Synchronisation dieser Erinnerungen über ein
+freiwilliges Benutzerkonto aktivieren.
 
 ## Erster Kontakt
 
