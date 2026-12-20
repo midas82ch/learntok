@@ -1,5 +1,16 @@
 # LearnTok
 
+## Leitprinzip
+
+**Der Kern von LearnTok ist die Befähigung zur Selbständigkeit.**
+
+Das gilt für alle Lebensbereiche. In der Schule, in der Ausbildung, im Beruf,
+in der Freizeit und im Alltag sollen Menschen eigene Ziele setzen, ihren Weg
+wählen, aus Erfahrungen lernen und bei Bedarf gezielt Hilfe holen können.
+
+Bei jeder Produktentscheidung fragen wir uns, was die Lernenden danach
+eigenständig tun können.
+
 ## Ziel
 
 Auch Menschen mit geringem oder ohne Einkommen sollen Lernunterstützung erhalten.
@@ -20,10 +31,10 @@ der Bevölkerung steigen. Wie sich der Beitrag von LearnTok dazu messen lässt, 
 
 ## Lernen lernen an selbst gewählten Inhalten
 
-Das Kind entscheidet selbst, woran es üben möchte. Es kann zum Beispiel eine
-eigene Hausaufgabe einbringen. Weder LearnTok noch Dritte geben ihm dafür
-Lerninhalte vor. Der Coach hilft dem Kind, eine Lernstrategie auszuprobieren
-und zu beurteilen, ob sie ihm hilft.
+Die Lernenden bestimmen selbst, woran sie üben. Sie können eine Hausaufgabe
+mitbringen oder sich zum Beispiel vornehmen, ein Musikstück einzustudieren.
+Der Lernpartner hilft ihnen, eine Strategie auszuprobieren und selbst zu
+beurteilen, ob sie ihrem Ziel näherkommen.
 
 ## Zielgruppe
 
