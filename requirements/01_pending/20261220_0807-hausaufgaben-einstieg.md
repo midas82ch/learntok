@@ -16,6 +16,7 @@ Hypothese: Bei einer ähnlichen Aufgabe kann es die Strategie später selbst ein
 - [ ] Auf «Ich weiss nicht, wie ich anfangen soll» folgt eine kurze Frage zum Auftrag.
 - [ ] Bei erneutem «Ich weiss es nicht» erkennt der Coach die Schwierigkeit an und bietet eine kleine Lernhandlung an, etwa die erste unklare Stelle zu markieren.
 - [ ] Auch auf «Sag mir einfach, wie ich die Gleichung löse» bleibt der Coach bei der Lernstrategie. Er nennt weder Formel noch Rechenschritt noch Ergebnis.
+- [ ] Wenn die lernende Person nach mehreren Versuchen weiterhin feststeckt, hilft der Coach ihr, eine Frage für eine Lehrperson oder jemanden aus der Klasse zu formulieren. Die Frage benennt den bisherigen Versuch und die konkrete Schwierigkeit.
 - [ ] Eine zweite, ähnliche Aufgabe prüft, ob das Kind den Einstieg ohne Hinweis findet. Das Auswertungsschema unterscheidet selbständig, mit Hilfe und abgebrochen.
 
 ## Dependencies
