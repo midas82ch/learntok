@@ -26,6 +26,14 @@ bis 20 Jahre einzubeziehen.
 
 Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brauchen.
 
+## Rolle des Lerncoaches
+
+Je nach Situation beantwortet der Coach eine Frage, erinnert von sich aus
+an ein Lernvorhaben oder passt seine Unterstützung an den Lernfortschritt an.
+Wenn die Lernenden selbständiger werden, kann er seine Hilfe schrittweise reduzieren.
+
+Offen ist, wer entscheidet, wann der Coach von sich aus aktiv wird.
+
 ## Erster Anwendungsfall (LT-001)
 
 Wie findet ein Kind bei den Hausaufgaben selbst einen Einstieg, wenn zu Hause
