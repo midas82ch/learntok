@@ -1,5 +1,7 @@
 # LearnTok
 
+[Priorisierte Anforderungen, MVP-Vorschlag und offene Entscheidungen](requirements/README.md)
+
 ## Leitprinzip
 
 **Der Kern von LearnTok ist die Befähigung zur Selbständigkeit.**
@@ -48,13 +50,13 @@ Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brau
 ## Plattform
 
 LearnTok startet als installierbare Web-App (PWA). Die Lernbegleitung ist
-direkt im Browser nutzbar (LT-001). Eine native App kommt später bei Bedarf
+direkt im Browser nutzbar (LT-002). Eine native App kommt später bei Bedarf
 infrage. Wann das freiwillige Konto für Gerätewechsel sinnvoll ist, bleibt offen.
 
 ## Zugang und Gerätewechsel
 
 Lernende können sofort anonym und ohne Registrierung eine ganze Lerneinheit
-abschliessen (LT-001). LearnTok speichert ausdrücklich bestätigte Erinnerungen
+abschliessen (LT-002). LearnTok speichert ausdrücklich bestätigte Erinnerungen
 zu Lernstrategien standardmässig nur auf dem Gerät. Für einen Gerätewechsel
 können Lernende künftig die Synchronisation dieser Erinnerungen über ein
 freiwilliges Benutzerkonto aktivieren.
@@ -152,7 +154,7 @@ ihre KI-Kompetenz entwickeln.
 
 Sie können jederzeit alle gespeicherten Einträge in verständlicher Sprache einsehen.
 
-### Lerngedächtnis und Löschung am Sitzungsende (LT-001)
+### Lerngedächtnis und Löschung am Sitzungsende (LT-005, LT-006)
 
 Nach jeder Reflexion prüfen die Lernenden mit dem Lernpartner, was sie
 festhalten möchten. Ein Eintrag beschreibt die Strategie, die Bedingungen
