@@ -26,6 +26,13 @@ bis 20 Jahre einzubeziehen.
 
 Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brauchen.
 
+## Zugang und Gerätewechsel
+
+Lernende können sofort anonym und ohne Registrierung eine ganze Lerneinheit
+abschliessen (LT-001). Langfristig soll ein freiwilliges Konto ermöglichen,
+ausdrücklich bestätigte Erinnerungen zu Lernstrategien nach einem Gerätewechsel
+weiter zu nutzen.
+
 ## Erster Kontakt
 
 Die Lernenden starten direkt mit ihrem aktuellen Lernanliegen.
