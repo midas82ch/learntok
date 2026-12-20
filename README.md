@@ -7,8 +7,8 @@ Der Zugang soll unabhängig von Organisationen sein und keine finanziellen Verpf
 
 ## Wirkungshypothese
 
-Wenn Menschen lernen, wie sie lernen können, wird die Gesellschaft erfolgreicher.
-Wie sich dieser Erfolg zeigt, ist noch offen.
+Wenn Menschen lernen, wie sie selbständig lernen können, könnte der Bildungsstand
+der Bevölkerung steigen. Wie sich der Beitrag von LearnTok dazu messen lässt, ist offen.
 
 ## Erster Anwendungsfall (LT-001)
 
