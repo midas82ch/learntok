@@ -1,5 +1,17 @@
 # LearnTok
 
+## Ziel
+
+Auch Menschen mit geringem oder ohne Einkommen sollen Lernunterstützung erhalten.
+Der Zugang soll unabhängig von Organisationen sein und keine finanziellen Verpflichtungen mit sich bringen.
+
+## Wirkungshypothese
+
+Wenn Menschen lernen, wie sie lernen können, wird die Gesellschaft erfolgreicher.
+Wie sich dieser Erfolg zeigt, ist noch offen.
+
+## Erster Anwendungsfall (LT-001)
+
 Wie findet ein Kind bei den Hausaufgaben selbst einen Einstieg, wenn zu Hause
 gerade niemand helfen kann? LearnTok soll kostenlose Lernbegleitung ermöglichen.
 
