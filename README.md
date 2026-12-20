@@ -1,1 +1,14 @@
-# learntok
+# LearnTok
+
+Wie findet ein Kind bei den Hausaufgaben selbst einen Einstieg, wenn zu Hause
+gerade niemand helfen kann? LearnTok soll kostenlose Lernbegleitung ermöglichen.
+
+## Arbeiten mit Codex
+
+Schreibe im Projektchat `RDD list` für den Überblick oder
+`RDD review hausaufgaben-einstieg` für die erste Anforderung.
+Das sind Anweisungen an den Assistenten. Der Ablauf ist in [AGENTS.md](AGENTS.md) hinterlegt.
+
+Quelle des [Originalprompts](llm-prompts/rdd.md) ist
+[ccl-abacus/requirement-driven-development](https://github.com/ccl-abacus/requirement-driven-development).
+Git-Blob: `d470d7626cb9dd748271060c720adf6f2a007c1a`.
