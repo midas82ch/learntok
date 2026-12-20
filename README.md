@@ -10,11 +10,15 @@ Der Zugang soll unabhängig von Organisationen sein und keine finanziellen Verpf
 Wenn Menschen lernen, wie sie selbständig lernen können, könnte der Bildungsstand
 der Bevölkerung steigen. Wie sich der Beitrag von LearnTok dazu messen lässt, ist offen.
 
-## Vorschlag für die erste Version
+## Lernen lernen an selbst gewählten Inhalten
 
-LearnTok könnte sich zunächst auf «Lernen lernen» beschränken.
-Offen ist, ob die Lernenden eigene Schulaufgaben zum Üben von Lernstrategien
-einbringen können. Auch die Altersgruppe ist noch offen.
+Das Kind entscheidet selbst, woran es üben möchte. Es kann zum Beispiel eine
+eigene Hausaufgabe einbringen. Weder LearnTok noch Dritte geben ihm dafür
+Lerninhalte vor. Der Coach hilft dem Kind, eine Lernstrategie auszuprobieren
+und zu beurteilen, ob sie ihm hilft.
+
+Offen ist, welche Fähigkeiten das Kind dafür braucht und ab welchem Alter
+es den Coach selbständig nutzen kann.
 
 ## Erster Anwendungsfall (LT-001)
 
