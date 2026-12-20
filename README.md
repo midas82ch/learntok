@@ -8,7 +8,7 @@ Der Zugang soll unabhängig von Organisationen sein und keine finanziellen Verpf
 ## Erfolg aus Sicht der Jugendlichen
 
 Nach einem halben Jahr sollen Jugendliche sagen können:
-«Ich brauche LearnTok nicht mehr. Ich weiss, wie ich selbständig lernen kann.»
+«Ich brauche LearnTok nicht mehr, weil ich meine eigene Lernstrategie gefunden habe.»
 
 Das zeigt sich zum Beispiel, wenn sie bei einer neuen Aufgabe selbst eine
 Strategie wählen, sie bei Bedarf anpassen oder gezielt um Hilfe bitten.
