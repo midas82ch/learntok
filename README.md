@@ -71,6 +71,12 @@ Am Ende jeder Lerneinheit regt der Lernpartner eine kurze Reflexion an.
 Er fragt zum Beispiel, was geholfen hat, was schwierig war oder was die
 Lernenden beim nächsten Mal anders machen möchten.
 
+## Langfristiger Lernfortschritt
+
+Eine gelegentliche Frage zur Entwicklung über mehrere Lerneinheiten hinweg
+hat geringe Priorität. Sie kann Teil der Abschlussreflexion sein, etwa
+«Was fällt dir beim Lernen heute leichter als vor ein paar Wochen?»
+
 ## Gedächtnis des Lernpartners
 
 Der Lernpartner merkt sich über Sitzungen hinweg ausschliesslich, welche
