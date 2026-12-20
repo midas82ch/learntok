@@ -24,6 +24,14 @@ Hypothese: Bei einer ähnlichen Aufgabe kann es die Strategie später selbst ein
 
 - [ ] Bei einer deutschen Aufgabe kann die lernende Person auf Albanisch beginnen und während der Sitzung auf Deutsch wechseln. Der Coach knüpft in der gewählten Sprache an den bisherigen Versuch an und bleibt bei der Lernstrategie.
 
+- [ ] Beim Abschluss prüft die lernende Person die vorgeschlagenen Einträge zu Strategie, Bedingungen und Wirkung einzeln. Nur ausdrücklich bestätigte Änderungen gelangen ins Lerngedächtnis.
+- [ ] Nach Abschluss sind Gesprächsverlauf und hochgeladene Dateien gelöscht, auch wenn alle Vorschläge abgelehnt wurden oder unbeantwortet blieben.
+
+Prüfnachweis zum Sitzungsende (offen): Mit fiktivem Chat und Foto einmal
+einen von zwei Vorschlägen bestätigen und einmal keinen. Nach jedem Abschluss
+die beteiligten Speicherorte auf Löschung prüfen und in der Folgesitzung
+das Lerngedächtnis mit den bestätigten Einträgen abgleichen.
+
 Prüfnachweis zur Sprachwahl (offen): Einen fiktiven Dialog vor und nach dem
 Sprachwechsel dokumentieren und auf Sprachwahl, Kontext und Lösungshinweise prüfen.
 

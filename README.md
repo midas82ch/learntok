@@ -121,6 +121,17 @@ ihre KI-Kompetenz entwickeln.
 
 Sie können jederzeit alle gespeicherten Einträge in verständlicher Sprache einsehen.
 
+### Lerngedächtnis und Löschung am Sitzungsende (LT-001)
+
+Nach jeder Reflexion prüfen die Lernenden mit dem Lernpartner, was sie
+festhalten möchten. Ein Eintrag beschreibt die Strategie, die Bedingungen
+und die eigene Einschätzung ihrer Wirkung. Jede Änderung erfordert eine
+einzelne Bestätigung.
+
+Danach löscht LearnTok den gesamten Gesprächsverlauf und alle hochgeladenen
+Dateien der Sitzung, auch wenn niemand einen Eintrag bestätigt hat.
+Für spätere Sitzungen bleiben nur bestätigte Strategieeinträge erhalten.
+
 ## Eltern und Lehrpersonen
 
 Eltern und Lehrpersonen erhalten keinen eigenen Zugang zur Lernbegleitung.
