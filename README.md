@@ -48,6 +48,9 @@ sie für dieses Anliegen hilfreich sind.
 
 ## Pädagogische Wissensgrundlage
 
+Wir erarbeiten den Methodenkatalog durch eigene wissenschaftliche
+Literaturrecherche. KI unterstützt uns bei der Suche und Auswertung der Studien.
+
 Der Lernpartner bezieht sein Wissen über Lernstrategien ausschliesslich aus
 einem kuratierten, wissenschaftlich fundierten Methodenkatalog. Jede Empfehlung
 muss auf einen freigegebenen Eintrag mit wissenschaftlicher Quelle zurückgehen.
