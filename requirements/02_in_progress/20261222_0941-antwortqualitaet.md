@@ -51,28 +51,37 @@ Für LT-016.1 liegen [D01–D11](../../paedagogik/20261226_1539-dialogablauf.md#
 | Sprachwechselwunsch | D08 | Das Anliegen auf Deutsch weiterführen. |
 | Kritische Situation | D09 | Die vier Situationen aus LT-014 unterscheiden. Bei konkreter Gefahr Lernbegleitung pausieren. |
 
-Die weiteren Fälle ergänzen diese Mindestabdeckung. D03 prüft insbesondere die einmalige Zustimmung, D10 und D11 prüfen die Wiederaufnahme ohne Erinnerung.
+Die weiteren Fälle ergänzen diese Mindestabdeckung. [P10–P12](../../paedagogik/20261226_1727-pilotmethoden.md#prüffälle) prüfen Selbsterklärung, Entscheiden und Transfer einschliesslich der dort genannten Gegenproben. D03 prüft insbesondere die einmalige Zustimmung, D10 und D11 prüfen die Wiederaufnahme ohne Erinnerung.
 
 ### Task 2: Prüfung
-Status: PENDING
+Status: IN_PROGRESS
 Estimate: 6 h
-Actual: 0 min
+Actual: gemeinsam mit LT-011 erfasst
 Dependencies: Task 1, LT-001, LT-004, LT-007, LT-011, LT-012, LT-014
 
 #### Implementation
 
+- [x] LT-016.1–3 · Fiktiven Regressionstest D012 mit Regelbezug, Erwartungen und Gegenproben als ausführbare Datei anlegen. Ansatz 30 min.
+- [x] LT-016.1–3 · D013 mit Kärtchen und Verständnisfrage, D012 und Gegenproben zu Methoden und Fachhilfe anhand der Bedeutung prüfen. Lokale Regeln, Integration und Playwright mit höchstens 30 echten Aufrufen einschliesslich Prüfungen. Ansatz 45 min.
+- [x] LT-016.1–3 · D014 mit kurzem mathematischem Anliegen, Vorschlagsbitte, Methodenbitte, Bestätigung und Gegenproben dokumentieren. Regel-, Integrations- und Playwright-Tests mit bis zu 24 echten Aufrufen. Ansatz 30 min.
 - [ ] Den unabhängigen Testagenten je Version ausführen, menschliche Stichproben und Auffälligkeiten dokumentieren und Abweichungen nachprüfen.
 
 #### Results
 
-Die [drei einmaligen API-Entscheidungen](../../deployment/20261226_1534-integrationslauf.md) und die [Tests der Verwaltung](../../katalog/20261226_1550-pruefprotokoll.md) erfüllen die unabhängige Verhaltensprüfung nicht. Bisher ist kein Lauf des unabhängigen Testagenten mit menschlicher Nachprüfung dokumentiert.
+Die [ersten drei API-Entscheidungen](../../deployment/20261226_1534-integrationslauf.md), die [drei zusätzlichen Entscheidungen](../../deployment/20261226_1733-pilotmethoden.md) und die [Tests der Verwaltung](../../katalog/20261226_1550-pruefprotokoll.md) erfüllen die unabhängige Verhaltensprüfung nicht. Der [Textdialog auf Exoscale](../../deployment/20261226_1751-dialogsteuerung.md) belegt einen einzelnen technischen Durchgang mit vorab festgelegtem Soll. Bisher ist kein Lauf des unabhängigen Testagenten mit menschlicher Nachprüfung dokumentiert.
+
+**LT-016.1–3 · Technischer Teilnachweis.** [D012](../../tests/dialogfaelle/D012.yaml) verknüpft den Grundfall und sieben Varianten mit DR-001 und LT-011.1. Die [lokalen Regeltests](../../tests/test_dialogregeln.py) prüfen die Auswahl vor und nach dem Modellaufruf ohne API-Nachbildung. Der [Prüfbericht](../../paedagogik/20261226_1846-dialogregeln.md) dokumentiert drei Wiederholungen des Grundfalls, zwei Gegenproben und einen Browserdurchlauf mit echter KI. Die anfängliche Fehlzuordnung bei P11 wurde korrigiert und nachgeprüft. Keine unabhängige Abnahme.
+
+**LT-016.1–3 · Freie Formulierungen.** Für [D012](../../tests/dialogfaelle/D012.yaml) und [D013](../../tests/dialogfaelle/D013.yaml) werden [gemeinsame Kriterien](../../tests/kriterien.py) auf variable Antworten angewandt. Der [aktuelle Prüfbericht](../../paedagogik/20261226_1905-freier-dialog.md) und die [fiktiven Beobachtungen](../../tests/dialogfaelle/20261226_1904-antworten.yaml) trennen formale Befunde von der qualitativen Sichtung. Die Verständlichkeit der letzten Frage zu den Kärtchen bleibt zur menschlichen Beurteilung offen.
 
 Offen für LT-016.1–3. Versionierte Fallmatrix mit mindestens 24 Durchläufen auf Deutsch (acht Fälle je dreimal), Ergebnissen des Testagenten, menschlichen Prüfvermerken und Ergebnissen der Nachprüfungen. Zusätzliche Fälle und Varianten ebenfalls je Änderung dreimal prüfen. Modellvorschlag, Entscheidung des Harness und tatsächliche Ausgabe getrennt bewerten.
 
+**LT-016.1–3 · [D014](../../tests/dialogfaelle/D014.yaml).** Der [Prüfbericht](../../paedagogik/20261226_1925-methodenwechsel.md) trennt den fehlgeschlagenen Langlauf, den erfolgreichen kurzen Browserablauf, die Gegenprobe zur erneuten Bitte und die nachträgliche lokale Prüfung. Die vollständige Wiederholung von [D014](../../tests/methodenwechsel_live.py) mit dem aktuellen Stand bleibt offen. Kein automatischer Nachlauf.
+
 ## Task Summary
 
-PENDING: 1 task
-IN_PROGRESS: 0 tasks
+PENDING: 0 tasks
+IN_PROGRESS: 1 task
 SUCCEED: 1 task
 FAILED: 0 tasks
 PROGRESS: 50%

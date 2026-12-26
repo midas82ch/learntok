@@ -1,5 +1,7 @@
 # LT-003 · Erster Integrationslauf auf Exoscale
 
+Der folgende Bericht bezieht sich auf die erste Fassung des Prüfskripts. Die [spätere Prüfung mit fünf Methoden](20261226_1733-pilotmethoden.md) hat einen eigenen Nachweis.
+
 Am 26. Dezember 2026 hat der Dienst `learntok-api-check.service` auf der Exoscale Micro drei fiktive deutsche Textfälle an die OpenAI Responses API gesendet. Alle drei Modellentscheidungen entsprachen dem vorab festgelegten Soll. Es gab keine Wiederholung.
 
 | UTC | Fall aus dem [Prüfbericht](../paedagogik/20261226_1510-pruefbericht-m01-m02.md#prüffälle) | Soll | Modell | Harness | Eingabe / Ausgabe in Tokens | Dauer |

@@ -1,3 +1,5 @@
 -r ../katalog/requirements.txt
+-r ../dialog/requirements.txt
+cryptography>=41
 httpx2==2.9.1
 ruff==0.16.0

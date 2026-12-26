@@ -80,6 +80,102 @@
           "url": "https://doi.org/10.1016/j.system.2023.103049"
         }
       ]
+    },
+    {
+      "id": "M04",
+      "erstfassung": 3,
+      "titel": "Zusammenhänge selbst erklären",
+      "zielgruppe": "12 bis 20 Jahre",
+      "ziel": "Herausfinden, welche Verbindung zwischen zwei Schritten noch unklar ist.",
+      "voraussetzung": "Die Person hat ein Beispiel schon bearbeitet und kann ihre Erklärung an einer verlässlichen Vorlage prüfen.",
+      "ablauf": "Die Person wählt zwei Stellen, erklärt sich in eigenen Worten, wie sie zusammenhängen, und gleicht ihre Erklärung mit der Vorlage ab. Bleibt eine Lücke, formuliert sie eine eigene Frage dazu.",
+      "grenze": "Ohne verlässliche Vergleichsmöglichkeit keine Selbsterklärung anregen. Der Peer liefert und bewertet keine fachliche Begründung. Für das reine Behalten von Fakten eignet sich bei passender Vorlage eher M01.",
+      "impuls": "Wie hängen die beiden Stellen für dich zusammen?",
+      "bericht": {
+        "befund": "Die Metaanalyse von Bisra und Mitarbeitenden umfasst 69 Effektgrössen und 5’917 Teilnehmende. Angeleitete Selbsterklärungen halfen im Mittel beim Lernen (g = 0,55). Die Mathematikübersicht von Rittle-Johnson und Mitarbeitenden zeigt kleine bis mittlere Vorteile unmittelbar nach dem Lernen, auch für das Verständnis.",
+        "gegenbefund": "Harders und Ebersbach fanden bei 208 Erwachsenen keinen Vorteil für das Erinnern von Fakten gegenüber erneutem Lesen bei gleicher Lernzeit. Nur ein Teil der Altersgruppe von 18 bis 59 Jahren überschneidet sich mit der Zielgruppe.",
+        "gewichtung": "Für die Frage, ob zwei Schritte verstanden wurden, ist die Mathematikübersicht besonders relevant. Der Vergleich bei gleicher Lernzeit begrenzt Aussagen zum Faktenlernen. Eine flüssige Erklärung allein sagt wenig über ihre Richtigkeit aus.",
+        "unsicherheit": "Die Ergebnisse der breiten Übersicht gelten für gemischte Altersgruppen und Aufgaben. Wie lange der Vorteil im Unterricht anhält und wie viel Anleitung die einzelnen Altersstufen brauchen, ist offen.",
+        "erwartung": "Ein kurzer Impuls könnte helfen, eine Lücke selbst zu entdecken. Beobachten, ob die Person nach dem Abgleich die Verbindung erklären oder eine präzise offene Frage benennen kann."
+      },
+      "quellen": [
+        {
+          "titel": "Bisra et al. (2018) · Metaanalyse zu Selbsterklärungen",
+          "url": "https://doi.org/10.1007/s10648-018-9434-x"
+        },
+        {
+          "titel": "Rittle-Johnson, Loehr und Durkin (2017) · Mathematik und Verständnis",
+          "url": "https://doi.org/10.1007/s11858-017-0834-z"
+        },
+        {
+          "titel": "Harders und Ebersbach (2026) · Gegenbefund zum Faktenlernen",
+          "url": "https://doi.org/10.1002/acp.70174"
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "erstfassung": 3,
+      "titel": "Nach eigenen Kriterien entscheiden",
+      "zielgruppe": "12 bis 20 Jahre",
+      "ziel": "Zwischen zwei möglichen Lernwegen selbst eine begründete Wahl treffen.",
+      "voraussetzung": "Es gibt ein eigenes Lernziel und mindestens zwei machbare Wege. Die Entscheidung ist überschaubar und lässt sich ändern.",
+      "ablauf": "Die Person nennt zwei Kriterien und entscheidet, welches heute mehr zählt. Sie prüft beide Wege anhand derselben Kriterien und wägt einen Nachteil ab. Fehlen wichtige Informationen, darf sie die Entscheidung vertagen.",
+      "grenze": "Der Peer entscheidet nicht für die Person. Keine Rangliste für Bildungswege und keine Berufsberatung. Bei einer folgenreichen Wahl höchstens offene Fragen für eine Beratung sammeln.",
+      "impuls": "Was ist dir heute bei deiner Wahl am wichtigsten?",
+      "bericht": {
+        "befund": "Bei Jacobson und Mitarbeitenden schnitt die Trainingsgruppe nach rund 15 Stunden Entscheidungstraining im Geschichtsunterricht im Kompetenztest besser ab. Teilgenommen haben 278 Jugendliche. Bei Siebert und Mitarbeitenden berichtete die Trainingsgruppe grössere Fortschritte beim Entscheiden und mehr Zutrauen bei der Berufswahl. Die 193 Teilnehmenden waren im Mittel 17,1 Jahre alt.",
+        "gegenbefund": "Bei Siebert und Mitarbeitenden zeigte sich kein entsprechender Vorteil für allgemeines Selbstwertgefühl oder berufliche Selbstwirksamkeit. Ob spätere Entscheidungen besser ausfielen, wurde damit nicht belegt.",
+        "gewichtung": "Der Leistungstest bei Jacobson zählt für die Fähigkeit zum Abwägen stärker als eine Selbsteinschätzung. Die zweite Studie passt zum Vorgehen mit eigenen Zielen und Alternativen. Die Klassen wurden dort nicht vollständig zufällig zugeteilt.",
+        "unsicherheit": "Die erste Studie betraf eine Schule mit fünf Lehrpersonen, zwei davon im Training. Die Wirkung der Lehrperson ist schwer abzugrenzen. Für die kurze Frage im Chat und für die jüngsten Lernenden fehlen direkte Nachweise.",
+        "erwartung": "Die Person könnte eine Wahl anhand eigener Prioritäten treffen. Beobachten, ob sie einen Nachteil oder einen Grund für das Vertagen nennt, ohne dass der Peer die Entscheidung vorgibt."
+      },
+      "quellen": [
+        {
+          "titel": "Jacobson et al. (2012) · Entscheidungskompetenz im Unterricht",
+          "url": "https://doi.org/10.1371/journal.pone.0045775"
+        },
+        {
+          "titel": "Siebert et al. (2023) · Eigene Ziele und Alternativen bei der Berufswahl",
+          "url": "https://doi.org/10.1111/dsji.12280"
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "erstfassung": 3,
+      "titel": "Erfahrungen auf Neues übertragen",
+      "zielgruppe": "12 bis 20 Jahre",
+      "ziel": "Aus zwei eigenen Versuchen ableiten, was in einer neuen Situation helfen könnte.",
+      "voraussetzung": "Die Person bringt zwei echte eigene Erfahrungen mit und möchte herausfinden, was sich davon für ein neues Vorhaben eignet.",
+      "ablauf": "Die Person vergleicht, was sie bei beiden Versuchen getan hat und was diesmal anders ist. Sie wählt selbst, was sie anpassen, ausprobieren oder bewusst weglassen will.",
+      "grenze": "Keine Erfahrung erfinden. Bei nur einem Beispiel oder während einer unbeeinflussten Transferprüfung keinen Vergleich anregen. Eine Anwendung nach einem Hinweis zählt als unterstützt.",
+      "impuls": "Was hast du bei beiden Versuchen ähnlich gemacht?",
+      "bericht": {
+        "befund": "Alfieri und Mitarbeitende fanden in 57 Experimenten im Mittel bessere Lernergebnisse beim Vergleichen von Fällen (d = 0,50). Bei 162 Jugendlichen der Klassen 7 und 8 unterstützte der Vergleich unterschiedlicher Wege zur gleichen Aufgabe das Verständnis und die flexible Wahl von Verfahren besonders.",
+        "gegenbefund": "In einer weiteren Untersuchung mit 236 Jugendlichen der Klassen 7 und 8 hing der Nutzen vom Vorwissen ab. In den Experimenten von Gick und Holyoak reichte ein einzelnes Beispiel selbst mit abstraktem Hinweis oft nicht für die Übertragung aus.",
+        "gewichtung": "Die Metaanalyse stützt das Vergleichen. Die Schulstudien zeigen, wann es bei vertrauten Vorgehensweisen hilft und wo fehlendes Vorwissen hinderlich ist. Die Laborstudie macht den Vergleich zweier Beispiele plausibel.",
+        "unsicherheit": "Die untersuchten Beispiele waren meist vorgegeben. Ob 12- bis 20-Jährige aus zwei eigenen Erlebnissen ohne weitere Hilfe ein Prinzip in einen anderen Lebensbereich übertragen, bleibt offen.",
+        "erwartung": "Die Person könnte eine Gemeinsamkeit und einen entscheidenden Unterschied benennen. Später vor jedem Hinweis beobachten, ob sie die Idee bei einem neuen Vorhaben selbst nutzt, verändert oder begründet verwirft."
+      },
+      "quellen": [
+        {
+          "titel": "Alfieri, Nokes-Malach und Schunn (2013) · Metaanalyse zu Fallvergleichen",
+          "url": "https://doi.org/10.1080/00461520.2013.775712"
+        },
+        {
+          "titel": "Rittle-Johnson und Star (2009) · Vergleich verschiedener Vorgehensweisen",
+          "url": "https://doi.org/10.1037/a0014224"
+        },
+        {
+          "titel": "Rittle-Johnson et al. (2009) · Bedeutung des Vorwissens",
+          "url": "https://eric.ed.gov/?id=EJ860917"
+        },
+        {
+          "titel": "Gick und Holyoak (1983) · Übertragung nach dem Vergleich zweier Beispiele",
+          "url": "https://doi.org/10.1016/0010-0285(83)90002-6"
+        }
+      ]
     }
   ]
 }

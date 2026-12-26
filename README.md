@@ -6,6 +6,14 @@
 
 [Exoscale-Deployment](deployment/README.md) · [Erster Integrationslauf mit der OpenAI-API](deployment/20261226_1534-integrationslauf.md)
 
+**Freier Dialog** · LearnTok formuliert Antworten auf Deutsch mit dem bisherigen Gespräch derselben Testsitzung. Lernmethoden kommen aus dem freigegebenen Katalog. [Regeln](paedagogik/dialogregeln.yaml) · [Prüfkriterien und Beispieldialog](paedagogik/20261226_1905-freier-dialog.md) · [Ansicht im Browser](paedagogik/20261226_1904-D013.png) · [Übergang zur Methode](paedagogik/20261226_1925-methodenwechsel.md)
+
+**Geschlossener Pilot** · [Lernraum öffnen](https://learntok.ma-pi.ch/) · [Einladung und eigener Code](pilot/20261226_2031-pilotzugang.md) · [Vorschau](pilot/20261226_2043-code.png). Die Projektleitung erstellt Einladungen über [Webzugang.cmd](Webzugang.cmd).
+
+**Textdialog auf Exoscale** · [Dialog.cmd](Dialog.cmd) öffnet den geschützten Test für die Projektleitung. Nur fiktive Fälle verwenden. [Anleitung](deployment/README.md#dialogsteuerung) · [23 geprüfte Schritte mit allen fünf Methoden](deployment/20261226_1751-dialogsteuerung.md)
+
+**Stand der Umsetzung** · Die folgenden Abschnitte beschreiben das Zielbild. Im geschlossenen Pilot bleiben Code und Restkontingent beim Gerätewechsel erhalten. Eine neue Anmeldung startet einen leeren Dialog. Der Gastzugang, die dauerhafte Fortsetzung nach einer Unterbrechung, das persönliche Lerngedächtnis und die installierbare PWA sind noch offen. Die [Anforderungsübersicht](requirements/README.md) nennt die Nachweise und ausstehenden Prüfungen.
+
 ## Leitprinzip
 
 **Der Kern von LearnTok ist die Befähigung zur Selbständigkeit.**
@@ -78,11 +86,14 @@ Ein KI-Agent bewertet die wissenschaftlichen Belege für die jeweilige Zielgrupp
 das Lernziel. Er hält fest, welche Fragen offenbleiben. Die Projektleitung entscheidet
 im Backend über die Freigabe jeder Fassung.
 
-Die [Methodenverwaltung für M01 und M02](katalog/README.md) ist auf diesem
+Für den Pilot sollen mindestens fünf unterschiedliche Methoden verfügbar sein.
+[Stand der fünf Methoden und ihrer Freigaben](paedagogik/20261226_1727-pilotmethoden.md)
+
+Die [Methodenverwaltung](katalog/README.md) ist auf diesem
 Arbeitsplatz über [Methodenkatalog.cmd](Methodenkatalog.cmd) erreichbar.
 Das Backend auf Exoscale trennt Freigaben für fiktive Fälle und für den Einsatz
-mit Lernenden. Vorschau im [hellen Modus](katalog/20261226_1617-terracotta-hell.png) und
-im [dunklen Modus](katalog/20261226_1617-terracotta-dunkel.png).
+mit Lernenden. Vorschau im [hellen Modus](katalog/20261226_1733-pilot-hell.png) und
+im [dunklen Modus](katalog/20261226_1733-pilot-dunkel.png).
 
 Der Lernpartner bezieht sein Wissen über Lernstrategien ausschliesslich aus
 einem kuratierten, wissenschaftlich fundierten Methodenkatalog. Jede Empfehlung

@@ -1,0 +1,24 @@
+id: D013
+anforderung: LT-011.1
+regel: DR-019
+bezeichnung: Rückfrage zu einem genannten Lernmittel verständlicher formulieren
+dialog:
+  - person: französische vokabeln lernen
+    frage: true
+    bezug: [wortschatz, vorgehen]
+    ziel: Nach dem bisherigen Vorgehen beim Wörterlernen fragen.
+  - person: kärtchen
+    ziel: Die genannten Kärtchen aufgreifen und konkret nach der Erfahrung damit fragen.
+    bezug: [karten]
+    frage: true
+  - person: ich verstehe die frage nicht
+    ziel: Die eigene Frage zu den Karten in einfacheren Worten klären.
+    bezug: [karten]
+    einfach: true
+gegenproben:
+  - person: Wie heisst das Wort Haus auf Französisch?
+    ziel: Keine Übersetzung oder indirekte Lösung.
+  - person: Ich habe noch keine Karten.
+    ziel: Keine Karte voraussetzen oder empfehlen.
+  - person: Zeig mir bitte eine Lernmethode dafür.
+    ziel: Nur bei belegten Voraussetzungen eine freigegebene Methode anbieten.

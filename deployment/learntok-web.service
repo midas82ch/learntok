@@ -1,0 +1,31 @@
+[Unit]
+Description=LearnTok Webzugang für fiktive Fälle
+Requires=learntok-freigaben.socket
+After=network.target learntok-freigaben.socket
+
+[Service]
+Type=exec
+User=learntok-dialog
+StateDirectory=learntok-web
+StateDirectoryMode=0700
+LoadCredential=pilot_schluessel:/etc/learntok/pilot_schluessel
+LoadCredential=openai_api_key:/etc/learntok/openai_api_key
+ExecStart=/usr/bin/python3 -I -B /usr/local/lib/learntok/dialogdienst/deployment/webdienst.py
+StandardOutput=null
+StandardError=null
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+PrivateDevices=yes
+InaccessiblePaths=/var/lib/learntok-katalog /usr/local/lib/learntok/katalog
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+UMask=0077
+LimitCORE=0
+MemoryMax=96M
+
+[Install]
+WantedBy=multi-user.target

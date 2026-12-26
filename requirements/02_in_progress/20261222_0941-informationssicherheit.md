@@ -37,13 +37,17 @@ Dependencies: keine für den Entwurf
 #### Implementation
 
 - [x] Die Trennung des API-Schlüssels von der Katalogverwaltung sowie den Zugriff auf die SQLite-Datei auf Exoscale dokumentieren.
+- [x] LT-018.1–2 · Einladungen einmalig einlösen, persönliche Codes geschützt verifizieren, Fehlversuche begrenzen, getrennte Sitzungen und Widerruf prüfen. Keine Zugangsdaten in URL-Abfragen, Protokollen oder Modellkontext. Ansatz 90 min.
+- [x] LT-018.1–2 · Prüfwerte für kurze Codes zusätzlich verschlüsseln, Eindeutigkeit auch bei zeitgleicher Einrichtung und Anmeldungen bestehender Zugänge erhalten. Ansatz 20 min.
 - [ ] Datenflüsse, Zugriffsrechte und Aufbewahrung je Speicherort dokumentieren.
 
 #### Results
 
-Zu LT-018.1–2 liegen [Schlüsselablage und Dienstzugriff](../../deployment/README.md), der [erste Prüflauf](../../deployment/20261226_1534-integrationslauf.md) sowie die [Zugriffsprüfung des Katalogs](../../katalog/20261226_1550-pruefprotokoll.md) vor. Der Katalogprozess konnte den API-Schlüssel nicht lesen. Ein unberechtigtes Systemkonto konnte weder Datenbank noch Verwaltungsprogramm lesen. Die Verwaltung protokolliert das SSH-Konto der Projektleitung. Der Nachweis einer persönlichen Zuordnung setzt dessen ausschliesslich persönliche Nutzung voraus.
+Zu LT-018.1–2 liegen [Schlüsselablage und Dienstzugriff](../../deployment/README.md), der [erste Prüflauf](../../deployment/20261226_1534-integrationslauf.md) sowie die [Zugriffsprüfung des Katalogs](../../katalog/20261226_1550-pruefprotokoll.md) vor. Der Katalogprozess konnte den API-Schlüssel nicht lesen. Ein unberechtigtes Systemkonto konnte weder Datenbank noch Verwaltungsprogramm lesen. Die Verwaltung protokolliert das SSH-Konto der Projektleitung. Der Nachweis einer persönlichen Zuordnung setzt dessen ausschliesslich persönliche Nutzung voraus. Beim [Textdialog auf Exoscale](../../deployment/20261226_1751-dialogsteuerung.md) konnte das Konto des Dialogs weder die ursprüngliche Schlüsseldatei noch die Katalogdatenbank direkt lesen. Über den lokalen Socket erhält es nur gültige Kennungen und Entscheidnummern für fiktive Fälle. Der [Pilotzugang](../../pilot/20261226_2031-pilotzugang.md) dokumentiert Einmalverwendung der Einladung, persistente Prüfwerte, getrennte Sitzungen und Widerruf. Öffentlicher HTTPS-Aufruf mit passendem Zertifikat geprüft. Die unabhängige Sicherheitsprüfung bleibt offen.
 
 Für LT-018.2–3 sind [Datenwege und Grenzen](../../architektur/20261226_1411-pilotarchitektur.md#a4-rohdaten-und-anbieteraufbewahrung-getrennt-behandeln) beschrieben. Die Einstellung `store: false` im Prüflauf belegt keine Löschung beim Anbieter. Fristen, Wiederholungen, Zuständigkeiten und Schutz des Wiederaufnahmestands sind offen.
+
+Die [Nachprüfung der Codewahl](../../pilot/20261226_2031-pilotzugang.md#nachprüfung-der-codewahl) belegt verschlüsselte Prüfwerte, die Übernahme bisheriger Zugänge und die eindeutige Vergabe bei parallelen Anfragen. Aufwand in LT-002 erfasst.
 
 ### Task 2: Prüfung
 Status: PENDING

@@ -1,0 +1,12 @@
+[Unit]
+Description=LearnTok Lesekanal für freigegebene fiktive Lernmethoden
+
+[Socket]
+ListenStream=/run/learntok-freigaben.sock
+SocketUser=learntok-dialog
+SocketMode=0600
+Accept=yes
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

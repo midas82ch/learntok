@@ -1,0 +1,38 @@
+{
+	admin off
+	on_demand_tls {
+		ask http://127.0.0.1:18277/erlaubt
+	}
+	servers {
+		timeouts {
+			read_header 10s
+			read_body 15s
+			idle 45s
+		}
+	}
+}
+
+http://127.0.0.1:18277 {
+	bind 127.0.0.1
+	@pilot {
+		path /erlaubt
+		query domain=learntok.ma-pi.ch
+	}
+	respond @pilot 200
+	respond 403
+}
+
+learntok.ma-pi.ch {
+	tls {
+		on_demand
+		issuer acme {
+			dir https://acme-v02.api.letsencrypt.org/directory
+			# Die CAA-Freigabe für dieses Konto erlaubt HTTP-01 über Port 80.
+			disable_tlsalpn_challenge
+		}
+	}
+	request_body {
+		max_size 10KB
+	}
+	reverse_proxy 127.0.0.1:18276
+}

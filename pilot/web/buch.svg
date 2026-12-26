@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="410" viewBox="0 0 490 410">
+<defs>
+<clipPath id="round"><circle cx="235" cy="201" r="172"/></clipPath>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M1 1h1" stroke="#7b3023" stroke-opacity=".22"/></pattern>
+<g id="pine"><path fill="#6b3224" d="M-2 0h4v-14l11 2-8-17 6 2-7-14 4 1-8-21-8 21 4-1-7 14 6-2-8 17 11-2z"/></g>
+<g id="pages"><path d="M246 347Q170 300 64 291L100 193Q180 192 246 246Z" fill="#fff6e4" stroke="#6a3020" stroke-width="3.4" stroke-linejoin="round"/>
+<path d="M234 313Q172 274 89 269M232 322Q172 284 84 278M229 330Q170 293 79 286" stroke="#cc875f" fill="none" stroke-width="1.8"/>
+<path d="M246 245Q186 183 109 176L83 265Q181 267 246 330Z" fill="#fffbef" stroke="#6a3020" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M246 246Q211 195 170 189Q201 210 212 262L246 327Z" fill="#edbd90"/>
+<path d="M129 202q46 7 83 36M124 216q45 7 80 34M120 230q32 5 52 16" fill="none" stroke="#c77950" stroke-width="3" stroke-linecap="round"/></g>
+</defs>
+<g clip-path="url(#round)">
+<circle cx="235" cy="201" r="172" fill="#fae3cc"/>
+<circle cx="276" cy="161" r="83" fill="#e98b56"/>
+<circle cx="276" cy="161" r="83" fill="url(#dots)"/>
+<path d="M20 175Q110 94 213 190T450 145V385H20Z" fill="#d87e51"/>
+<path d="M26 236Q123 246 230 197T444 161V393H26Z" fill="#b65339"/>
+<path d="M25 170Q102 150 244 234T450 201V400H25Z" fill="#8f3929"/>
+<path d="M23 176Q92 150 164 219T433 178V400H23Z" fill="url(#dots)"/>
+<use href="#pine" transform="translate(90 224) scale(1.1)"/><use href="#pine" transform="translate(112 220) scale(.73)"/><use href="#pine" transform="translate(380 218) scale(1.25)"/><use href="#pine" transform="translate(355 207) scale(.75)"/>
+<path fill="#fffaee" d="M75 119q7-20 26-17 14-35 47-13 20-1 26 15 16 2 20 15zM310 131q6-16 23-14 15-27 37-9 15 0 21 23z"/>
+</g>
+<ellipse cx="245" cy="364" rx="149" ry="10" fill="#ad593b" opacity=".13"/>
+<path d="M46 299 83 207Q172 212 246 259Q320 210 404 207L447 300Q345 316 260 354Q246 365 232 354Q147 314 46 299Z" fill="#a4402b" stroke="#632c1b" stroke-width="4" stroke-linejoin="round"/>
+<use href="#pages"/><use href="#pages" transform="translate(492) scale(-1 1)"/>
+<path d="M329 217q19-8 25-9l20 83-15-4-10 15z" fill="#b84731"/>
+<path d="M249 221C176 161 336 148 271 129S216 209 317 99" stroke="#743227" fill="none" stroke-dasharray="6 7" stroke-linecap="round" stroke-width="3"/>
+<g stroke="#6b3023" stroke-width="3" stroke-linejoin="round"><path d="M290 64 427 25 352 117 339 82 323 101 321 80Z" fill="#fff8e6"/><path d="M323 101 321 80 427 25 339 82Z" fill="#e7ab81"/></g>
+<path d="M174 68v-24m-12 12h24M442 157v-21m-10 10h20M45 174v-20m-10 10h20" stroke="#bf603d" stroke-width="4" stroke-linecap="round"/>
+</svg>

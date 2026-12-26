@@ -190,6 +190,26 @@ def manage(path, request, *, user):
         return overview(db)
 
 
+def approved(db, mid, version, *, fictional):
+    """Innerhalb eines einzigen Lesestandes prüfen, einschliesslich Entscheidnummer."""
+    if type(fictional) is not bool or type(version) is not int or not isinstance(mid, str):
+        return None
+    row = latest(db, mid)
+    if not row or row["fassung"] != version:
+        return None
+    decision = state(db, mid, version, "test" if fictional else "einsatz")
+    if (
+        decision["entscheid"] != "freigegeben"
+        or decision["verantwortlich"] != OWNER
+        or not decision["zeit_utc"]
+    ):
+        return None
+    item = json.loads(row["inhalt"])
+    if not complete(item) or item["id"] != mid:
+        return None
+    return item, decision["nr"]
+
+
 def released(path, mid, version, *, fictional=False):
     """Direkt vor einer Ausgabe erneut lesen. Passung und Zustimmung prüft LT-011."""
     if type(version) is not int or type(fictional) is not bool or not isinstance(mid, str):
@@ -197,19 +217,10 @@ def released(path, mid, version, *, fictional=False):
     try:
         with closing(connect(path)) as db, db:
             db.execute("BEGIN")
-            row = latest(db, mid)
-            if not row or row["fassung"] != version:
+            result = approved(db, mid, version, fictional=fictional)
+            if result is None:
                 return None
-            decision = state(db, mid, version, "test" if fictional else "einsatz")
-            if (
-                decision["entscheid"] != "freigegeben"
-                or decision["verantwortlich"] != OWNER
-                or not decision["zeit_utc"]
-            ):
-                return None
-            item = json.loads(row["inhalt"])
-            if not complete(item) or item["id"] != mid:
-                return None
+            item, _ = result
             return {
                 key: item[key] for key in ("id", "ziel", "voraussetzung", "grenze", "impuls")
             } | {"fassung": version}

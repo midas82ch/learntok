@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LearnTok · Lernraum</title>
+    <link rel="icon" href="/buch.svg" />
+    <link rel="stylesheet" href="/stil.css" />
+    <script defer src="/lernen.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M3 6q8-1 15 5v25Q11 30 3 30zM22 11q7-6 15-5v24q-8 0-15 6z"
+          />
+          <path fill="#d47b4b" d="M22 9Q26 3 33 2v19q-6 2-11 7z" /></svg
+        >LearnTok
+      </div>
+      <button class="plain" id="info">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 16v-5m0-3v-.3" /></svg
+        >Hinweise
+      </button>
+    </header>
+    <main>
+      <section id="gate">
+        <img src="/buch.svg" alt="" width="490" height="410" />
+        <div class="entry">
+          <span class="label">Geschützter Pilot</span>
+          <h1 id="title">Dein Lernraum</h1>
+          <p id="intro">
+            Melde dich mit deinem persönlichen Code an. Zum ersten Mal hier?
+            Öffne deinen Einladungslink.
+          </p>
+          <form id="login" method="post">
+            <label for="code">Dein Code</label>
+            <input
+              type="password"
+              id="code"
+              required
+              autocomplete="current-password"
+              autocapitalize="none"
+              spellcheck="false"
+              aria-describedby="intro error"
+            />
+            <div id="confirm" hidden>
+              <label for="repeat">Code wiederholen</label>
+              <input
+                type="password"
+                id="repeat"
+                disabled
+                autocomplete="new-password"
+                autocapitalize="none"
+                spellcheck="false"
+                aria-describedby="error"
+              />
+            </div>
+            <p id="error" role="alert"></p>
+            <button class="go" type="submit">
+              <span id="submit">Lernraum öffnen</span>
+              <svg
+                viewBox="0 0 24 24"
+                width="23"
+                height="23"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+      <section id="room" hidden>
+        <div class="bar">
+          <span class="label">Testdialog</span
+          ><button id="pause" class="plain">Pause</button
+          ><button id="end" class="plain">Beenden</button>
+        </div>
+        <div id="history">
+          <div id="welcome">
+            <h1 tabindex="-1">Was möchtest du lernen?</h1>
+            <p>
+              Ich bin ein KI-Lernpartner. Ich helfe dir, deinen eigenen Weg zu
+              finden. Die Aufgabe löst du selbst.
+            </p>
+          </div>
+          <div
+            id="messages"
+            role="log"
+            aria-label="Dialog"
+            aria-live="polite"
+            aria-relevant="additions"
+          ></div>
+        </div>
+        <div id="break" hidden>
+          <h2>Deine Pause</h2>
+          <p>
+            Lass diesen Tab offen. Du kannst hier weiterlernen, solange dein
+            Testzugang gilt.
+          </p>
+          <button class="go" id="resume">Fortsetzen</button>
+        </div>
+        <form id="ask" method="post">
+          <label for="text">Deine Nachricht</label>
+          <div class="compose">
+            <textarea
+              id="text"
+              required
+              rows="2"
+              maxlength="1200"
+              placeholder="Ich möchte …"
+            ></textarea>
+            <button class="go" aria-label="Senden" title="Senden">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M12 20V4m-7 7 7-7 7 7" />
+              </svg>
+            </button>
+          </div>
+        </form>
+        <div class="count">
+          <span role="status" id="status"></span><span id="left"></span>
+        </div>
+      </section>
+    </main>
+    <footer>Keine persönlichen Daten eingeben</footer>
+    <dialog aria-labelledby="hint">
+      <h2 id="hint">Zum Testzugang</h2>
+      <p>
+        Mit deiner Einladung hast du 24 Stunden Zeit, einen eigenen Code zu
+        wählen. Er ist dein einziger Schlüssel zum Lernraum, auch auf anderen
+        Geräten. Halte ihn geheim. Wenn du ihn vergisst, brauchst du eine neue
+        Einladung.
+      </p>
+      <p>
+        Für eine freie Antwort sendet LearnTok den bisherigen Dialog dieser
+        Sitzung an OpenAI. Die Antwort und ihre Prüfung verbrauchen zusammen
+        zwei KI-Aufrufe.
+      </p>
+      <p>
+        Eine Sitzung dauert höchstens eine Stunde. Wenn du die Seite neu lädst
+        oder auf «Beenden» klickst, endet der Dialog. Dein Code und die übrigen
+        KI-Aufrufe bleiben erhalten.
+      </p>
+      <form method="dialog">
+        <button type="submit" class="go">Verstanden</button>
+      </form>
+    </dialog>
+  </body>
+</html>

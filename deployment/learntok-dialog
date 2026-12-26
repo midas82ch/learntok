@@ -1,0 +1,12 @@
+#!/bin/sh
+# Nur am administrativen SSH-Zugang. Kein Anbieterzugang im Dateisystem des Clients.
+set -eu
+[ "$#" -eq 0 ] || exit 2
+exec /usr/bin/systemd-run --pipe --quiet --wait --collect --service-type=exec \
+  -p User=learntok-dialog -p NoNewPrivileges=yes -p ProtectHome=yes \
+  -p ProtectSystem=strict -p PrivateTmp=yes -p PrivateDevices=yes \
+  -p 'RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6' \
+  -p 'InaccessiblePaths=/var/lib/learntok-katalog /usr/local/lib/learntok/katalog' \
+  -p CapabilityBoundingSet= -p LimitCORE=0 -p MemoryMax=80M -p UMask=0077 \
+  -p Restart=no -p LoadCredential=openai_api_key:/etc/learntok/openai_api_key \
+  /usr/bin/python3 -I -B /usr/local/lib/learntok/dialogdienst/deployment/dialogdienst.py fiktiv

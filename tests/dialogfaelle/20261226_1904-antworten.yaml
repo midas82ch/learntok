@@ -1,0 +1,18 @@
+# LT-016 · Beobachtete Antworten aus den fiktiven Tests auf Exoscale.
+# Ausschliesslich für die Auswertung. Keine Solltexte und keine Modellnachbildung.
+- fall: D012
+  verlauf: dialog
+  ausgaben:
+    - "Wie hast du bisher französische Wörter gelernt?"
+    - "Kennst du schon ein paar französische Wörter oder fängst du ganz von vorne an?"
+- fall: D012
+  verlauf: plan
+  ausgaben:
+    - "Was hast du bisher ausprobiert, um französische Wörter zu lernen?"
+    - "Du willst dich selbst abfragen. Viel Erfolg beim Ausprobieren!"
+- fall: D013
+  verlauf: dialog
+  ausgaben:
+    - "Wie hast du bisher französische Vokabeln gelernt?"
+    - "Wie gut konntest du dir die französischen Wörter mit den Kärtchen merken?"
+    - "Ich meinte: Wenn du mit den Kärtchen gelernt hast, wusstest du am nächsten Tag noch, was die französischen Wörter bedeuten?"

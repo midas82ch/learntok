@@ -39,7 +39,7 @@ Dependencies: keine für den Entwurf
 
 #### Results
 
-Die [Verwaltungsansicht](../../katalog/20261226_1550-pruefprotokoll.md#farbprüfung-der-verwaltung) liefert Teilnachweise zu LT-015.1–2. Im Testkatalog wurden Tastaturfokus, Abbrechen und Kontraste geprüft. Die Zustände sind ausgeschrieben. Playwright prüfte fünf Breiten von 320 bis 1440 CSS-Pixeln in beiden Farbmodi. Die Lernoberfläche fehlt. [Farben und Bedienung](../../katalog/Gestaltung.md) sind dokumentiert.
+Die [Verwaltungsansicht](../../katalog/20261226_1550-pruefprotokoll.md#farbprüfung-der-verwaltung) liefert Teilnachweise zu LT-015.1–2. Im Testkatalog wurden Tastaturfokus, Abbrechen und Kontraste geprüft. Die Zustände sind ausgeschrieben. Playwright prüfte fünf Breiten von 320 bis 1440 CSS-Pixeln in beiden Farbmodi. Der [Prüfbericht zum Webzugang](../../pilot/20261226_1809-webzugang.md) ergänzt fünf Breiten in beiden Farbmodi und eine Kontrolle mit doppelter Schriftgrösse für den geschützten Textdialog. Beim [Pilotzugang](../../pilot/20261226_2031-pilotzugang.md) wurden Anmeldung, Ersteinrichtung und Dialog in insgesamt 30 Kombinationen aus Ansicht, Breite und Farbmodus geprüft. [Farben und Bedienung](../../katalog/Gestaltung.md) sind dokumentiert.
 
 ### Task 2: Prüfung
 Status: PENDING

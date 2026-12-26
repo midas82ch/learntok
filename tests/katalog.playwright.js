@@ -35,6 +35,23 @@ async (page) => {
   await page.keyboard.press("Enter");
   await page.reload();
   await el("#app").waitFor({ timeout: 4000 });
+  const reports = [
+    ["M04", "Harders", 3],
+    ["M08", "Siebert", 2],
+    ["M10", "Vorwissen", 4],
+  ];
+  assert((await el("#items button").count()) >= 5, "Fünf Pilotmethoden");
+  for (const [id, evidence, count] of reports) {
+    await el("#items button").filter({ hasText: id }).click();
+    await el("#evidence").click();
+    assert((await el("#code").innerText()).includes(id + " · Fassung 3"), id);
+    assert((await el("#body").innerText()).includes(evidence), "Prüfbericht " + id);
+    assert((await el("#body a").count()) === count, "Quellen " + id);
+    assert((await el("#controls .badge").allInnerTexts()).join() === "Gesperrt,Gesperrt", id);
+    await el("#controls button").first().click();
+    assert((await el("#desc").innerText()).includes(id + " · Fassung 3 · Fiktive Fälle"), id);
+    await el("#cancel").click();
+  }
   await el("#items button").nth(1).click();
   await el("#evidence").click();
   const report = await el("#body").innerText();

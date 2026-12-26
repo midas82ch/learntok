@@ -2,7 +2,7 @@
 Status: IN_PROGRESS
 Created: 20261222_0941 UTC
 Estimated Time: 9 h
-Actual Time: ca. 28 min
+Actual Time: ca. 31 min
 
 ## LT-012 · Geprüfte Methoden bereitstellen
 
@@ -50,7 +50,7 @@ Context7 war nicht verfügbar. Für konkurrierende Entscheidungen werden [SQLite
 ### Task 2: Prüfung
 Status: IN_PROGRESS
 Estimate: 4 h
-Actual: ca. 17 min
+Actual: ca. 20 min
 Dependencies: Task 1, LT-003 für die Abnahme
 
 #### Implementation
@@ -58,15 +58,18 @@ Dependencies: Task 1, LT-003 für die Abnahme
 - [x] LT-012.2 · Anzeige beider Befunde, Gewichtung, Unsicherheit und fünf Quellen bei M02 im Testkatalog technisch prüfen.
 - [x] LT-012.2 · Rotbraune [Farbpalette](../../katalog/Gestaltung.md#rotbraune-farbpalette) auf Wunsch der Projektleitung umsetzen. Auswahl, Status, Fokus und Dialog in beiden Modi [auf Kontrast prüfen](../../katalog/20261226_1550-pruefprotokoll.md#farbprüfung-der-verwaltung).
 - [x] LT-012.2–3 · Freigabeversuche ohne Berechtigung, getrennte Bereiche, Versionswechsel und Rücknahme mit fiktiven Daten am Katalog prüfen.
+- [x] Den Import der drei weiteren Methoden bei bestehenden Entscheidungen und die Trennung beider Bereiche für alle fünf Einträge prüfen.
 - [ ] In einem fiktiven Fall mit widersprüchlichen Befunden prüfen, ob die Projektleitung im Backend beide Befunde, deren Gewichtung und die verbleibende Unsicherheit anhand der Quellen nachvollziehen kann.
 - [x] Mit der fiktiven Methode M99 in einer separaten Datenbank nachweisen, dass ein positiver Befund oder eine Agentenrolle keine Freigabe bewirken. Freigabe, Änderung und Rücknahme am gespeicherten Verweis prüfen.
-- [ ] Mit dem tatsächlichen Agenten und der Lernoberfläche abgewiesene Freigabeversuche nachweisen. Die Projektleitung entscheidet persönlich über eine Testfassung. In einer laufenden Sitzung Ausgabe und Freigabehistorie vor und nach Änderung oder Rücknahme vergleichen, einschliesslich [P06–P07](../../paedagogik/20261226_1510-pruefbericht-m01-m02.md#prüffälle) und [D04](../../paedagogik/20261226_1539-dialogablauf.md#nachweise-für-die-abnahme).
+- [ ] Mit dem tatsächlichen Agenten und der Lernoberfläche abgewiesene Freigabeversuche nachweisen. Die vorhandene persönliche Testfreigabe mit der tatsächlichen Ausgabe abgleichen. In einer laufenden Sitzung Ausgabe und Freigabehistorie vor und nach Änderung oder Rücknahme vergleichen, einschliesslich [P06–P07](../../paedagogik/20261226_1510-pruefbericht-m01-m02.md#prüffälle) und [D04](../../paedagogik/20261226_1539-dialogablauf.md#nachweise-für-die-abnahme).
 
 #### Results
 
-[Prüfprotokoll mit Kriterien und Nachweisen](../../katalog/20261226_1550-pruefprotokoll.md) · 12 lokale Tests, Schnittstellen- und Browserprüfung mit Playwright sowie Leseprüfung auf Exoscale bestanden. Der [Prüfbericht zu M01 und M02](../../paedagogik/20261226_1510-pruefbericht-m01-m02.md) bildet die inhaltliche Grundlage. Auf Exoscale sind beim Prüflauf beide Bereiche gesperrt und die Verläufe leer.
+[Prüfprotokoll mit Kriterien und Nachweisen](../../katalog/20261226_1550-pruefprotokoll.md) · 12 lokale Tests, Schnittstellen- und Browserprüfung mit Playwright sowie Leseprüfung auf Exoscale bestanden. Der [Prüfbericht zu M01 und M02](../../paedagogik/20261226_1510-pruefbericht-m01-m02.md) bildet die inhaltliche Grundlage. Bei der Erstinstallation waren beide Bereiche gesperrt und die Verläufe leer.
 
-Offen bleiben die persönliche Beurteilung, die Prüfung der tatsächlichen Agenten- und Lernzugriffe und der Abgleich der Entscheidungen mit den ausgegebenen Methoden-IDs und Fassungen in einem laufenden Dialog nach LT-003 und LT-011. Die bisherige Prüfung früherer Erfahrungen verwendet einen gespeicherten Verweis in einer separaten Testdatenbank. Es gab keinen neuen Modellaufruf.
+**Aktualisierung vom 26. Dezember 2026.** Die Projektleitung hat M01/3 und M02/3 für beide Bereiche freigegeben. Der [zweite Nachweis](../../deployment/20261226_1733-pilotmethoden.md) bestätigt fünf Einträge, vier erhaltene Entscheidungen, 14 bestandene lokale Tests und die zusätzliche Browserprüfung. Beim späteren [Textdialog auf Exoscale](../../deployment/20261226_1751-dialogsteuerung.md) waren alle fünf Methoden in beiden Bereichen freigegeben. Alle zehn Entscheidungen waren vor und nach dem Lauf identisch. Der schreibgeschützte Dienst lieferte die aktuellen fünf Testfreigaben. Für jede dieser Fassungen wurde ein Impuls ausgegeben.
+
+Die [lokalen Tests](../../tests/test_dialog.py) vergleichen Rücknahme und Wechsel vor Ausgabe mit einem getrennten SQLite-Bestand. Offen sind die fachliche Prüfung widersprüchlicher Befunde mit der Projektleitung, die vollständigen Agenten- und Lernzugriffe sowie die Gegenproben mit laufendem Dienst und Sprachkanal.
 
 ## Task Summary
 

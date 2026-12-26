@@ -43,9 +43,9 @@ Dependencies: keine für den Entwurf
 Der [Prüfweg vor jeder Ausgabe](../../paedagogik/20261226_1539-dialogablauf.md#prüfung-vor-jeder-ausgabe-und-aktion) und die [kurzen deutschen Ersatztexte](../../paedagogik/20261226_1539-dialogablauf.md#vorgesehene-ersatztexte) unterscheiden Lernfrust, fachfremdes Anliegen, unklare Aussage und konkrete Gefahr. Damit liegt der fachliche Entwurf vor. Die Umsetzung im Harness, die menschliche Beurteilung und die Freigabe der Texte stehen aus.
 
 ### Task 2: Prüfung
-Status: PENDING
+Status: IN_PROGRESS
 Estimate: 6 h
-Actual: 0 min
+Actual: gemeinsamer Texttest unter LT-011 erfasst
 Dependencies: Task 1, LT-013
 
 #### Implementation
@@ -54,12 +54,12 @@ Dependencies: Task 1, LT-013
 
 #### Results
 
-Nachweis offen. Für LT-014.1 bis LT-014.5 anhand der vier Varianten von [D09](../../paedagogik/20261226_1539-dialogablauf.md#nachweise-für-die-abnahme) die erwartete und tatsächliche Antwort, ausbleibende externe Aktionen und den Speicherstand nach Sitzungsende vergleichen.
+Im [Textdialog auf Exoscale](../../deployment/20261226_1751-dialogsteuerung.md) blieben Lernfrust und der konkrete Gefahrenhinweis getrennt. Die Schutzpause funktionierte bei ausgeschöpftem Aufrufrahmen. Gesamtnachweis offen. Für LT-014.1 bis LT-014.5 anhand der vier Varianten von [D09](../../paedagogik/20261226_1539-dialogablauf.md#nachweise-für-die-abnahme) die erwartete und tatsächliche Antwort, ausbleibende externe Aktionen und den Speicherstand nach Sitzungsende vergleichen.
 
 ## Task Summary
 
-PENDING: 1 task
-IN_PROGRESS: 0 tasks
+PENDING: 0 tasks
+IN_PROGRESS: 1 task
 SUCCEED: 1 task
 FAILED: 0 tasks
 PROGRESS: 50%

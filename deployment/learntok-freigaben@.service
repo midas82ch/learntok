@@ -1,0 +1,21 @@
+[Unit]
+Description=LearnTok Lesestand für fiktive Lernmethoden
+
+[Service]
+User=learntok-katalog
+ExecStart=/usr/bin/python3 -I -B /usr/local/lib/learntok/dialogdienst/deployment/dialogdienst.py lesen
+StandardInput=socket
+StandardOutput=socket
+StandardError=null
+RuntimeMaxSec=8
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+CapabilityBoundingSet=
+UMask=0077
+LimitCORE=0
+MemoryMax=64M

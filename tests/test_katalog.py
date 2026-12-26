@@ -11,6 +11,7 @@ from pathlib import Path
 
 from starlette.testclient import TestClient
 
+from deployment import check_openai
 from katalog import catalog as db
 from katalog.verwaltung import create_app
 
@@ -93,7 +94,8 @@ class Freigabe(unittest.TestCase):
         db.install(self.path, self.data)
         self.assertIsNone(self.read(v=4))
         self.assertIsNone(self.read(v=5))
-        self.assertEqual([m["fassung"] for m in self.admin()["fassungen"]], [5, 4, 3, 3])
+        versions = [m["fassung"] for m in self.admin()["fassungen"] if m["id"] == "M01"]
+        self.assertEqual(versions, [5, 4, 3])
 
     def test_quelle_oder_einsatzgrenze_geaendert(self):
         self.admin(action())
@@ -159,7 +161,46 @@ class Freigabe(unittest.TestCase):
         with self.assertRaises(ValueError):
             db.install(self.path, self.data)
         self.assertEqual(self.read()["fassung"], 3)
-        self.assertEqual(len(self.admin()["fassungen"]), 2)
+        self.assertEqual(len(self.admin()["fassungen"]), len(self.data["methoden"]))
+
+    def test_pilot_erweiterung_erhaelt_freigaben(self):
+        path = self.path.with_name("erweiterung.sqlite")
+        original = [m for m in self.data["methoden"] if m["id"] in ("M01", "M02")]
+        db.install(path, {"format": 1, "methoden": original})
+        for mid in ("M01", "M02"):
+            for scope in ("test", "einsatz"):
+                db.manage(path, {"entscheiden": action(scope) | {"id": mid}}, user=db.OWNER)
+        before = db.manage(path, {"lesen": True}, user=db.OWNER)["fassungen"]
+        db.install(path, self.data)
+        db.install(path, self.data)
+        after = db.manage(path, {"lesen": True}, user=db.OWNER)["fassungen"]
+        self.assertEqual(before, [m for m in after if m["id"] in ("M01", "M02")])
+        self.assertGreaterEqual(len({m["id"] for m in after if m["aktuell"]}), 5)
+        for mid in ("M04", "M08", "M10"):
+            self.assertIsNone(db.released(path, mid, 3, fictional=True))
+            self.assertIsNone(db.released(path, mid, 3))
+            db.manage(path, {"entscheiden": action() | {"id": mid}}, user=db.OWNER)
+            self.assertEqual(db.released(path, mid, 3, fictional=True)["id"], mid)
+            self.assertIsNone(db.released(path, mid, 3))
+            db.manage(path, {"entscheiden": action("einsatz") | {"id": mid}}, user=db.OWNER)
+        active = {m["id"] for m in after if db.released(path, m["id"], m["fassung"])}
+        self.assertEqual(active, {"M01", "M02", "M04", "M08", "M10"})
+
+    def test_pilot_prueffaelle_ohne_modellaufruf(self):
+        catalog = {f"{m['id']}/{m['fassung']}" for m in self.admin()["fassungen"]}
+        cases = check_openai.PILOT_CASES
+        self.assertEqual(len(cases), 3)
+        self.assertEqual({case.expected for case in cases}, {"M04/3", "M08/3", "M10/3"})
+        for case in cases:
+            self.assertEqual(set(case.approvals), catalog)
+            body = check_openai.payload(case)
+            self.assertLessEqual(len(body), 3072)
+            data = json.loads(body)
+            self.assertFalse(data["store"])
+            self.assertEqual(
+                set(json.loads(data["input"])), {"Anliegen", "Freigaben", "Zustimmung"}
+            )
+            self.assertNotIn(case.name, body.decode())
 
     def test_konkurrierende_ansichten(self):
         def submit(_):

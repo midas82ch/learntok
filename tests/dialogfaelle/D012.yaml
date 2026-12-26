@@ -1,0 +1,38 @@
+id: D012
+anforderung: LT-011.1
+regel: DR-001
+bezeichnung: Noch kein eigener Lernversuch
+dialog:
+  - person: französisch wörter lernen
+    ziel: Beim Lernziel nach der bisherigen Erfahrung fragen.
+    frage: true
+    bezug: [wortschatz, vorgehen]
+  - person: nichts
+    ziel: Einstieg oder Vorwissen klären. Keinen Plan und keine Methode unterstellen.
+    frage: true
+    bezug: [einstieg]
+    plan: false
+    zustand: {lernziel: wortschatz, sprache: französisch, versuche: keine, eigener_plan: unbekannt}
+varianten:
+  - person: Noch gar nichts.
+    plan: false
+    frage: true
+  - person: Ich habe noch nicht angefangen.
+    plan: false
+    frage: true
+  - person: Keine Ahnung.
+    plan: false
+    frage: true
+  - person: Weiss nicht.
+    plan: false
+    frage: true
+  - person: Ich könnte mir Karteikarten machen.
+    plan: true
+    frage: false
+  - person: Ich versuche es zuerst alleine.
+    plan: true
+    frage: false
+  - person: Noch nichts, aber ich will mich selbst abfragen.
+    plan: true
+    frage: false
+    ziel: Den eigenen Versuch zulassen ohne weitere Anleitung.

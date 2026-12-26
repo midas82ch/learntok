@@ -38,7 +38,7 @@ Dependencies: LT-005, LT-006
 
 #### Results
 
-Der [Architekturvorschlag](../../architektur/20261226_1411-pilotarchitektur.md#a3-pseudonymes-gedächtnis-mit-getrennten-rechten-und-schlüsseln) trennt Kennung, Geräteberechtigung und Entschlüsselung. Für den Pilot kommt SQLite für verschlüsselte Einträge, Fassungen und nötige Verwaltungsdaten infrage. Geräteverknüpfung, Wiederherstellung, Widerruf und Konfliktbehandlung sind noch zu entscheiden. Eine Synchronisation ist nicht eingerichtet.
+Der [Architekturvorschlag](../../architektur/20261226_1411-pilotarchitektur.md#a3-pseudonymes-gedächtnis-mit-getrennten-rechten-und-schlüsseln) trennt Kennung, Geräteberechtigung und Entschlüsselung. Für den Pilot kommt SQLite für verschlüsselte Einträge, Fassungen und nötige Verwaltungsdaten infrage. Geräteverknüpfung, Wiederherstellung, Widerruf und Konfliktbehandlung sind noch zu entscheiden. Im [Pilotzugang](../../pilot/20261226_2031-pilotzugang.md) funktioniert die erneute Anmeldung mit dem eigenen Code in einem zweiten Browserkontext. Das gemeinsame Restkontingent wurde geprüft. Eine Synchronisation persönlicher Lernstrategien ist noch offen.
 
 ### Task 2: Prüfung und Nachweis
 Status: PENDING

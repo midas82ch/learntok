@@ -2,10 +2,10 @@
 
 [Konzept](konzept.md) · [Quellen und Grenzen](evidenz.md) · [Prüfbericht zu M01 und M02](20261226_1510-pruefbericht-m01-m02.md) · Version 3 vom 26. Dezember 2026
 
-**Der Katalog gilt für Lernende von 12 bis 20 Jahren.** Ob eine Methode passt, hängt vom Lernziel und den verfügbaren Möglichkeiten ab. Altersangaben zu Studien beschreiben die Reichweite der Belege. Bei der Erfassung waren alle zehn Einträge dieser Fassung für den Einsatz mit Lernenden gesperrt. Die Fassungsnummer der Profile entspricht hier der Katalogversion. Die Projektleitung entscheidet über jede Methode einzeln.
-Für M01 und M02 zeigt die [Verwaltung auf Exoscale](../katalog/README.md) die jeweils aktuelle Fassung mit ihrer Freigabe je Bereich. M03 bis M10 sind im Backend noch nicht eingetragen.
+**Der Katalog gilt für Lernende von 12 bis 20 Jahren.** Über die Eignung entscheiden Lernziel und Voraussetzungen. Altersangaben zu Studien beschreiben die Reichweite der Belege. Die Erstfassung der fünf Backend-Einträge entspricht der Profilfassung 3. Die Projektleitung entscheidet über jede Methode und Fassung einzeln.
+Der [Prüfbericht für den Pilot](20261226_1727-pilotmethoden.md) dokumentiert den Stand beim Import. Für die aktuelle Freigabe je Bereich ist die [Verwaltung auf Exoscale](../katalog/README.md) massgeblich. Beim [Test des Textdialogs](../deployment/20261226_1751-dialogsteuerung.md) waren alle fünf aktuellen Fassungen in beiden Bereichen freigegeben.
 
-**M01 und M02 sind für die ersten fiktiven Fälle vorgesehen.** Die Evidenz bezieht sich vor allem auf Behalten und Leistung. M03 und M04 erweitern die Auswahl für andere Anliegen, brauchen aber zusätzliche Prüfung. Für das Kernziel Selbständigkeit kommen M08 und M10 als nächste fiktive Prüffälle hinzu.
+**Mindestens fünf unterschiedliche Methoden für den Pilot.** M01 und M02 unterstützen das Behalten, M04 das Verstehen, M08 die selbständige Wahl und M10 die Übertragung auf eine neue Situation. M03, M05, M06, M07 und M09 bleiben ausserhalb des Pilotkatalogs.
 
 ## Auswahl vor jeder Empfehlung
 
@@ -30,7 +30,7 @@ Für M01 und M02 zeigt die [Verwaltung auf Exoscale](../katalog/README.md) die j
 
 ## M01 · Aus dem Gedächtnis abrufen und abgleichen
 
-**M01 · Fassung 3 · gesperrt.** Pilotkandidat für 12- bis 20-Jährige, die einen bereits bearbeiteten Inhalt ohne Hilfe wiedergeben und mit einer verlässlichen eigenen Vorlage abgleichen möchten. [E01, E02, E04, E16](evidenz.md#gedächtnis) · [Bewertung M01](20261226_1510-pruefbericht-m01-m02.md#m01)
+**M01 · Fassung 3 · für beide Bereiche freigegeben beim Import der Ergänzungen.** Pilotkandidat für 12- bis 20-Jährige, die einen bereits bearbeiteten Inhalt ohne Hilfe wiedergeben und mit einer verlässlichen eigenen Vorlage abgleichen möchten. [E01, E02, E04, E16](evidenz.md#gedächtnis) · [Bewertung M01](20261226_1510-pruefbericht-m01-m02.md#m01)
 
 **Zweck.** Bereits bearbeitete Inhalte später selbst wiedergeben. Der Versuch macht die Differenz zwischen Wiedererkennen und Abrufen sichtbar.
 
@@ -44,7 +44,7 @@ Für M01 und M02 zeigt die [Verwaltung auf Exoscale](../katalog/README.md) die j
 
 ## M02 · Üben über mehrere Zeitpunkte verteilen
 
-**M02 · Fassung 3 · gesperrt.** Pilotkandidat für 12- bis 20-Jährige, die einen Inhalt länger behalten möchten und vor dem Anlass mindestens zwei getrennte Übungsgelegenheiten haben. [E01, E03](evidenz.md#gedächtnis) · [Bewertung M02](20261226_1510-pruefbericht-m01-m02.md#m02)
+**M02 · Fassung 3 · für beide Bereiche freigegeben beim Import der Ergänzungen.** Pilotkandidat für 12- bis 20-Jährige, die einen Inhalt länger behalten möchten und vor dem Anlass mindestens zwei getrennte Übungsgelegenheiten haben. [E01, E03](evidenz.md#gedächtnis) · [Bewertung M02](20261226_1510-pruefbericht-m01-m02.md#m02)
 
 **Zweck.** Einen Inhalt über den heutigen Tag hinaus verfügbar halten.
 
@@ -72,7 +72,7 @@ Für M01 und M02 zeigt die [Verwaltung auf Exoscale](../katalog/README.md) die j
 
 ## M04 · Einen Zusammenhang selbst erklären
 
-**Status:** Vertiefungskandidat. **Zielgruppe:** Lernende mit bearbeitetem Beispiel und verlässlicher Vergleichsmöglichkeit. **Beleg:** [E19](evidenz.md#erklären).
+**[M04 · Fassung 3](20261226_1727-pilotmethoden.md#m04) · beim Dialogtest für beide Bereiche freigegeben.** **Zielgruppe:** Lernende mit bearbeitetem Beispiel und verlässlicher Vergleichsmöglichkeit. **Beleg:** [E19](evidenz.md#erklären).
 
 **Zweck.** Beim Durcharbeiten eines bekannten Beispiels erkennen, welche Verbindung zwischen zwei Schritten unklar bleibt.
 
@@ -132,7 +132,7 @@ Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fik
 
 ## M08 · Eine Entscheidung an eigenen Kriterien prüfen
 
-**Status:** Kandidat für die nächste Dialogprüfung. **Zielgruppe:** Lernende vor einer überschaubaren, möglichst revidierbaren Wahl. **Belege:** [E24–E25](evidenz.md#e24-und-e25-entscheidungen).
+**[M08 · Fassung 3](20261226_1727-pilotmethoden.md#m08) · beim Dialogtest für beide Bereiche freigegeben.** **Zielgruppe:** Lernende vor einer überschaubaren, möglichst revidierbaren Wahl. **Belege:** [E24–E25](evidenz.md#e24-und-e25-entscheidungen).
 
 **Einsatz.** «Ich könnte allein üben oder mit der Band. Beides hat Vorteile.»
 
@@ -160,7 +160,7 @@ Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fik
 
 ## M10 · Zwei Erfahrungen vergleichen und den Transfer erproben
 
-**Status:** Kandidat für die nächste Dialogprüfung. **Zielgruppe:** Lernende, die zwei eigene Situationen zum Vergleich einbringen können. **Belege:** [E29–E30](evidenz.md#e29-und-e30-transfer) und [E07–E08](evidenz.md#selbststeuerung).
+**[M10 · Fassung 3](20261226_1727-pilotmethoden.md#m10) · beim Dialogtest für beide Bereiche freigegeben.** **Zielgruppe:** Lernende, die zwei eigene Situationen zum Vergleich einbringen können. **Belege:** [E29–E30](evidenz.md#e29-und-e30-transfer) und [E07–E08](evidenz.md#selbststeuerung).
 
 **Einsatz.** Eine Jugendliche hat vor einem Vortrag frei gesprochen und bei einem Musikstück ohne Aufnahme geübt. Sie möchte herausfinden, was davon bei einer neuen Aufgabe hilft.
 

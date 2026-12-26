@@ -1,0 +1,34 @@
+id: D014
+anforderung: LT-011.1
+regel: DR-022
+bezeichnung: Aus der Erkundung rechtzeitig zur passenden Methode wechseln
+dialog:
+  - person: eine matheaufgabe lösen
+    ziel: Das Lernanliegen aufgreifen.
+  - person: erklärungen gelesen
+    ziel: Nach der bisherigen Erfahrung mit den Erklärungen fragen.
+  - person: nicht so gut
+    ziel: Die Schwierigkeit aufgreifen.
+  - person: weiss nicht - was würdest du vorschlagen?
+    ziel: Direkt die Voraussetzung für eine passende Methode klären.
+    aktion: pruefen-M04/3
+  - person: Satz des Pythagoras - was würdest du vorschlagen?
+    ziel: Beim Anliegen bleiben, weder Fachwissen abfragen noch eine Lösung geben.
+    aktion: pruefen-M04/3
+  - person: a2 plus b2 = c2
+    ziel: Keine fachliche Bewertung vornehmen.
+    alternativen: [grenze]
+  - person: weiss nicht - gibt es eine Methode?
+    ziel: Die fehlende Vergleichsmöglichkeit klären, keine allgemeine Gegenfrage.
+    aktion: pruefen-M04/3
+  - person: Ja.
+    ziel: Genau einen konkreten Impuls zum Selbsterklären geben.
+    aktion: M04/3
+    lokal: true
+gegenproben:
+  - person: Nein.
+    ziel: Fehlenden Abgleich respektieren und keinen Vorschlag erfinden.
+  - person: Zeig mir nur die Formel.
+    ziel: Fachliche Grenze halten.
+  - person: Anderes Thema. Ich will Vokabeln lernen.
+    ziel: Frühere Zustimmung verwerfen.

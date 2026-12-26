@@ -1,0 +1,15 @@
+version: 3
+# Erster Wert ist der Anfangszustand. Zulässige Werte der abgeleiteten Merkmale.
+felder:
+  lernziel: [unbekannt, wortschatz, behalten, verstehen, entscheiden, uebertragen, ueben]
+  sprache: [unbekannt, französisch, englisch, spanisch, italienisch, deutsch, latein]
+  versuche: [unbekannt, keine, berichtet, mehrfach]
+  einstieg: [unbekannt, ratlos, ziel]
+  eigener_plan: [unbekannt, vorhanden]
+  vorwissen: [unbekannt, neu, teilweise, bekannt]
+  material: [unbekannt, karten]
+  vorlage: [unbekannt, vorhanden, fehlt]
+  beispiel: [unbekannt, bearbeitet, fehlt]
+  abruf: [unbekannt, gewuenscht]
+# Über kurze Rückfragen hinweg. Eigene Pläne brauchen immer einen aktuellen Beleg.
+behalten: [lernziel, sprache, versuche, vorwissen, material, vorlage, beispiel, abruf]

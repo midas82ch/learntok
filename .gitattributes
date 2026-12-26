@@ -1,6 +1,15 @@
 deployment/*.py text eol=lf
 deployment/*.conf text eol=lf
 deployment/*.service text eol=lf
+deployment/*.socket text eol=lf
+deployment/learntok-dialog text eol=lf
+dialog/*.py text eol=lf
+paedagogik/*.yaml text eol=lf
+tests/dialogfaelle/*.yaml text eol=lf
+Dialog.cmd text eol=crlf
+Webzugang.cmd text eol=crlf
+deployment/Caddyfile text eol=lf
+pilot/*.py text eol=lf
 deployment/*.sh text eol=lf
 katalog/*.py text eol=lf
 katalog/*.sql text eol=lf

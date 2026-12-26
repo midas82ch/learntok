@@ -5,13 +5,13 @@ Die Projektleitung entscheidet für jede Fassung einzeln. [LT-012](../requiremen
 ## Auf diesem PC öffnen
 
 1. Im Projektordner [Methodenkatalog.cmd](../Methodenkatalog.cmd) doppelklicken. Alternativ im Projektordner `py -3 -B -m katalog.verwaltung` ausführen. Das Konsolenfenster während der Arbeit offen lassen.
-2. **M01** oder **M02** auswählen. Unter **Methode** das Ziel, die Voraussetzungen, den Impuls und die Grenzen lesen.
+2. Die gewünschte Methode aus **M01, M02, M04, M08 und M10** auswählen. Bei bereits geöffnetem Fenster zuerst **Aktualisieren** wählen. Unter **Methode** das Ziel, die Voraussetzungen, den Impuls und die Grenzen lesen.
 3. Unter **Prüfbericht** Befund, Gegenbefund, Gewichtung und Unsicherheit mit den verlinkten Quellen vergleichen. Die erwartete Wirkung in LearnTok ist eine Hypothese.
 4. Falls die Fassung für den nächsten Test überzeugt, unter **Fiktive Fälle** auf **Freigeben** klicken. Methode, Fassung und Bereich prüfen und mit **Jetzt freigeben** bestätigen. **Abbrechen** oder Escape verwirft den Vorgang. Im Zweifelsfall gesperrt lassen.
 5. Unter **Verlauf** die Entscheidung prüfen. Zum Widerruf im betreffenden Bereich **Zurücknehmen** wählen und bestätigen. Bei Verbindungsabbruch oder konkurrierender Änderung zuerst **Aktualisieren** und den Verlauf prüfen.
 6. Tab schliessen und die Verwaltung im Konsolenfenster mit Strg+C beenden.
 
-**Einsatz mit Lernenden** ist eine eigene Entscheidung. Für die nächsten Prüfungen sind ausschliesslich fiktive Fälle vorgesehen. Eine Methodenfreigabe ersetzt keine Pilotabnahme. Der [Prüfstand](20261226_1550-pruefprotokoll.md) nennt die offenen Punkte.
+**Einsatz mit Lernenden** ist eine eigene Entscheidung. Für die nächsten Prüfungen sind ausschliesslich fiktive Fälle vorgesehen. Eine Methodenfreigabe ersetzt keine Pilotabnahme. Der [Prüfstand für fünf Methoden](../deployment/20261226_1733-pilotmethoden.md) nennt die offenen Punkte.
 
 ## Zugang
 
@@ -25,7 +25,7 @@ Auf Exoscale führt SSH pro Anfrage ein festes Programm als Systemkonto `learnto
 
 ## Fassungen und Entscheidungen
 
-- [methoden.json](methoden.json) enthält im Format 1 die beiden ersten Einträge aus den [zehn Methodenprofilen](../paedagogik/methoden.md). Die Erstfassung 3 entspricht dem [vorliegenden Prüfbericht](../paedagogik/20261226_1510-pruefbericht-m01-m02.md). M03 bis M10 sind fachliche Entwürfe.
+- [methoden.json](methoden.json) enthält im Format 1 fünf der [zehn Methodenprofile](../paedagogik/methoden.md). Die Erstfassung 3 entspricht dem Stand der Prüfberichte für [M01 und M02](../paedagogik/20261226_1510-pruefbericht-m01-m02.md) sowie [M04, M08 und M10](../paedagogik/20261226_1727-pilotmethoden.md). Für LT-003.4 zählen unterschiedliche aktuell für Lernende freigegebene Methoden. M03, M05, M06, M07 und M09 bleiben fachliche Entwürfe.
 - [catalog.py](catalog.py) prüft Pflichtfelder, Zielgruppe, eindeutige IDs, Bericht und Quellen. Die wissenschaftliche Eignung einer Quelle ist Gegenstand der fachlichen Prüfung. Ein Import kann keine Freigabe enthalten.
 - [schema.sql](schema.sql) trennt unveränderliche Fassungen von Entscheidungen. Beim Einspielen eines geänderten Eintrags entsteht die nächste fortlaufende Fassung, auch bei Änderungen am Bericht oder an Quellen. Die Erstfassung bleibt unverändert. Die neue Fassung ist in beiden Bereichen gesperrt. Eine archivierte Fassung kann eingesehen und für neue Vorschläge nicht mehr verwendet werden.
 - Die Entscheidung enthält Methoden-ID, Fassung, Bereich, Freigabe oder Rücknahme, Konto und UTC-Zeit. Eine laufende Nummer sichert den geprüften Stand je Fassung und Bereich ab. Für einen veralteten Stand liefert die Verwaltung HTTP 409. Die Anwendung protokolliert Änderungen fortlaufend. Systemadministratoren können die Datenbank technisch verändern.
@@ -56,4 +56,4 @@ Nach erfolgreichem Import **Aktualisieren**, Fassung und beide Bereiche kontroll
 
 Die Lesefunktion `released(path, mid, version, fictional=False)` prüft die aktuelle Fassung und den letzten Entscheid für den konkreten Bereich. Nur der serverseitig bestimmte Testbetrieb darf `fictional=True` setzen. Fehlende, veraltete oder zurückgezogene Fassungen und Lesefehler ergeben keine Methode. Eine gespeicherte Erfahrung ist keine Freigabe.
 
-**Offen für LT-003 und LT-011** ist die Anbindung über einen beschränkten Lesezugriff. Vor der Modellanfrage die Auswahl filtern und unmittelbar vor der Ausgabe erneut prüfen. Bei fehlender Passung oder Sperre nach einer eigenen Erfahrung fragen. Der Lernprozess erhält keine Verwaltungsrechte. Die [bisherige API-Prüfung](../deployment/20261226_1534-integrationslauf.md) verwendet nur ihre separaten fiktiven Prüffälle.
+Für LT-003 und LT-011 verwendet der [Textdialog](../deployment/README.md#dialogsteuerung) einen getrennten [Leseweg](../dialog/freigaben.py) über einen lokalen Unix-Socket. Die Funktion `approved` prüft die aktuelle Fassung und den Entscheid in einem gemeinsamen Lesestand. Vor der Ausgabe werden auch die Entscheidnummer und der unveränderte Eintrag verglichen. Eine erneute Freigabe nach Rücknahme macht ältere Angebote ungültig. Der Dialog liest ausschliesslich den Bereich **Fiktive Fälle**. Der [Prüflauf](../deployment/20261226_1751-dialogsteuerung.md) bestätigt die fünf persönlichen Testfreigaben. Die beiden früheren API-Läufe verwendeten separate fiktive Freigaben.
