@@ -8,13 +8,13 @@ Actual Time: 0 h
 
 Lernende können bei einem Gerätewechsel auf bestätigte Strategien zurückgreifen.
 
-Priorität im Vorschlag: Später. Bezug zum Gespräch: F21–24.
+Priorität: MVP. Inhaltlich freigegeben. Bezug zum Gespräch: F21–24.
 Grobe Planungsschätzung für die beiden Aufgaben.
 
 ## Acceptance Criteria
 
-- [ ] LT-009.1 · Die lokale Nutzung bleibt ohne Konto möglich. Synchronisation beginnt erst nach aktiver Wahl mit einem freiwilligen Konto.
-- [ ] LT-009.2 · Auf Gerät B erscheinen nur bestätigte Strategieeinträge. Bei ausgeschalteter Synchronisation bleiben neue Einträge lokal.
+- [ ] LT-009.1 · Lernende können die Synchronisation zwischen Geräten und Plattformen ohne Benutzerkonto über eine pseudonyme Kennung aktivieren. Sie beginnt nur auf ausdrücklichen Wunsch. Die Kennung allein berechtigt nicht zum Zugriff. Die Person kann die Berechtigung eines Geräts entziehen.
+- [ ] LT-009.2 · Auf dem berechtigten Gerät B erscheinen nur bestätigte Strategieeinträge. Ihr Inhalt wird vor der Übertragung auf dem Gerät verschlüsselt. Der Abgleich umfasst weder Rohdialoge noch den Stand einer unterbrochenen Sitzung. Bei ausgeschalteter Synchronisation bleiben neue Einträge lokal.
 
 ## Dependencies
 
@@ -34,11 +34,11 @@ Dependencies: LT-005, LT-006
 
 #### Implementation
 
-- [ ] Kontomodell und Umgang mit Konflikten klären.
+- [ ] Geräteverknüpfung, Schutz des Identifikators und Umgang mit Konflikten klären. Die technische Umsetzung ist offen.
 
 #### Results
 
-Offen. Entwurf ausstehend.
+Der [Architekturvorschlag](../../architektur/20261226_1411-pilotarchitektur.md#a3-pseudonymes-gedächtnis-mit-getrennten-rechten-und-schlüsseln) trennt Kennung, Geräteberechtigung und Entschlüsselung. Für den Pilot kommt SQLite für verschlüsselte Einträge, Fassungen und nötige Verwaltungsdaten infrage. Geräteverknüpfung, Wiederherstellung, Widerruf und Konfliktbehandlung sind noch zu entscheiden. Eine Synchronisation ist nicht eingerichtet.
 
 ### Task 2: Prüfung und Nachweis
 Status: PENDING
@@ -52,7 +52,7 @@ Dependencies: Task 1
 
 #### Results
 
-Offen. Vergleich beider Geräte vor und nach Aktivierung.
+Offen. LT-009.1 und LT-009.2 auf zwei Plattformen ohne Konto prüfen. Vor Aktivierung bleiben Einträge lokal. Nach Aktivierung erscheinen nur bestätigte Strategien auf Gerät B. Nach Deaktivierung bleiben neue Einträge auf Gerät A. Zugriff mit Kennung allein und nach Widerruf abweisen. Bei gleichzeitiger Änderung und späterer Verbindung eines zuvor getrennten Geräts weder bestätigte Fassungen still überschreiben noch gelöschte Einträge wiederherstellen.
 
 ## Task Summary
 

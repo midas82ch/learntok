@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "methoden": [
+    {
+      "id": "M01",
+      "erstfassung": 3,
+      "titel": "Abrufen und abgleichen",
+      "zielgruppe": "12 bis 20 Jahre",
+      "ziel": "Bereits bearbeitete Inhalte aus dem Gedächtnis wiedergeben und selbst überprüfen.",
+      "voraussetzung": "Der Inhalt ist verstanden. Die Person hat eine verlässliche Vorlage und möchte prüfen, woran sie sich ohne Hilfe erinnert.",
+      "ablauf": "Die Person wählt einen Ausschnitt, verdeckt die Vorlage und gibt den Inhalt aus dem Kopf wieder. Danach vergleicht sie selbst und entscheidet, was sie nochmals üben will.",
+      "grenze": "Bei fehlendem Verständnis oder unklarer Vorlage ungeeignet. Der Peer liefert und bewertet keine fachlichen Antworten.",
+      "impuls": "Was fällt dir noch ein, wenn du das Blatt kurz umdrehst?",
+      "bericht": {
+        "befund": "In 31 Schulstudien mit 3’391 Lernenden war die Leistung nach Abrufübungen im Mittel besser als nach anderen Lernaktivitäten. Der Unterschied betrug 0,37 Standardabweichungen (95%-Konfidenzintervall 0,18 bis 0,56). Der Befund war für Faktenwissen besonders deutlich.",
+        "gegenbefund": "In Klasse 8 brachten reine Definitionsfragen keinen gesicherten Vorteil für neue Anwendungen. An einer Fachhochschule nutzten Studierende nach einer Anleitung im dritten Durchgang häufiger freiwillig Abrufübungen. Die Abschlussleistung verbesserte sich nicht nachweisbar.",
+        "gewichtung": "Für das Behalten von Fakten wiegt die breite Schulsynthese besonders schwer. Die Fachhochschulstudie ist für die selbständige Strategiewahl aussagekräftiger, weil die Teilnehmenden im dritten Durchgang selbst wählen konnten.",
+        "unsicherheit": "Die 116 Studierenden waren 16 bis 25 Jahre alt. Für 16- bis 20-Jährige fehlen getrennte Ergebnisse. Die Studien belegen keine selbständige Nutzung über alle Altersgruppen und Lebensbereiche hinweg.",
+        "erwartung": "Der kurze Impuls könnte Lernenden helfen, Wiedererkennen und freien Abruf zu unterscheiden. Später ohne Hinweis beobachten, ob sie selbst den Abruf wählen, vergleichen und einen nächsten Schritt ableiten."
+      },
+      "quellen": [
+        {
+          "titel": "Ruitenburg et al. (2026) · Metaanalyse im Schulunterricht",
+          "url": "https://doi.org/10.1007/s10648-026-10225-5"
+        },
+        {
+          "titel": "Roediger et al. (2011) · Behalten in Klasse 6",
+          "url": "https://doi.org/10.1037/a0026252"
+        },
+        {
+          "titel": "McDaniel et al. (2013) · Anwendung in Klasse 8",
+          "url": "https://doi.org/10.1002/acp.2914"
+        },
+        {
+          "titel": "Broeren et al. (2021) · Eigene Strategiewahl",
+          "url": "https://doi.org/10.1016/j.cedpsych.2020.101939"
+        },
+        {
+          "titel": "Agarwal et al. (2021) · Systematische Übersicht",
+          "url": "https://doi.org/10.1007/s10648-021-09595-9"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "erstfassung": 3,
+      "titel": "Üben auf mehrere Termine verteilen",
+      "zielgruppe": "12 bis 20 Jahre",
+      "ziel": "Einen Inhalt über den heutigen Tag hinaus behalten.",
+      "voraussetzung": "Die Person hat ein längerfristiges Lernziel und mindestens zwei getrennte Übungsgelegenheiten vor dem Anlass.",
+      "ablauf": "Die Person verteilt die verfügbare Übungszeit auf eigene Termine. Beim nächsten Versuch prüft sie, was noch gelingt, und passt den Abstand bei Bedarf an.",
+      "grenze": "Bei nur einem Termin ungeeignet. Keine allgemeingültigen Abstände vorgeben. Keine Benachrichtigungen. Ein Kalendereintrag belegt noch keine Übung.",
+      "impuls": "Wann könntest du bis dahin an zwei verschiedenen Tagen üben?",
+      "bericht": {
+        "befund": "15 Schulstudien mit 2’010 Lernenden ergaben im Mittel 0,20 Standardabweichungen Vorteil (95%-Konfidenzintervall 0,03 bis 0,36). Gegenüber geballtem Üben war der Unterschied deutlicher. In Klasse 7 war der Vorteil nach zwei Wochen unklar, nach sechs Wochen erkennbar.",
+        "gegenbefund": "Gegenüber bereits verteiltem Üben war kein zusätzlicher Vorteil gesichert. Yan und Zhou fanden bei 67 Studierenden von 20 bis 23 Jahren Hinweise auf einen Vorteil geballten Übens für die spätere Genauigkeit bei englischen Vokabeln.",
+        "gewichtung": "Für den Vergleich mit geballtem Üben hat die Schulsynthese das grösste Gewicht. Der Gegenbefund überschneidet sich nur beim Alter 20 mit der Zielgruppe und war nur in Auszügen zugänglich. Er spricht gegen pauschale Versprechen.",
+        "unsicherheit": "In der Mathematikstudie mit 12- bis 14-Jährigen wurden nur 81 von 142 Personen ausgewertet. Für junge Erwachsene fehlen getrennte Befunde je Jahrgang. Die Experimente liefern keinen für alle optimalen Abstand.",
+        "erwartung": "Der Dialog könnte helfen, selbst passende Zeitpunkte zu wählen. Später getrennt beobachten, ob die Person tatsächlich erneut übt und den Abstand anhand eigener Erfahrungen beurteilt."
+      },
+      "quellen": [
+        {
+          "titel": "Ruitenburg et al. (2026) · Metaanalyse im Schulunterricht",
+          "url": "https://doi.org/10.1007/s10648-026-10225-5"
+        },
+        {
+          "titel": "Barzagar Nazari & Ebersbach (2019) · Klasse 7",
+          "url": "https://doi.org/10.1016/j.tine.2019.100122"
+        },
+        {
+          "titel": "Bloom & Shuell (1981) · Klassen 9 bis 12",
+          "url": "https://pdf.retrievalpractice.org/spacing/Bloom_Shuell_1981.pdf"
+        },
+        {
+          "titel": "Cepeda et al. (2009) · Junge Erwachsene",
+          "url": "https://escholarship.org/content/qt1n15d7xr/qt1n15d7xr.pdf#page=8"
+        },
+        {
+          "titel": "Yan & Zhou (2023) · Gegenbefund",
+          "url": "https://doi.org/10.1016/j.system.2023.103049"
+        }
+      ]
+    }
+  ]
+}

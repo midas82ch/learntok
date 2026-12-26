@@ -2,6 +2,8 @@
 
 [Konzept](konzept.md) · [Katalog](methoden.md) · Recherche vom 20. Dezember 2026
 
+Die Zielgruppe für LearnTok umfasst durchgehend **12- bis 20-Jährige**. Die folgenden 30 Einträge beschreiben die tatsächlich untersuchten Gruppen. Der [Prüfbericht vom 26. Dezember 2026](20261226_1510-pruefbericht-m01-m02.md) ergänzt für M01 und M02 Befunde aus der Sekundarstufe und dem Studium und bewertet die Übertragbarkeit auf LearnTok (LT-003, LT-012.2).
+
 ## Vorgehen und Aussagekraft
 
 Gezielte Literaturrecherche mit vier parallelen Perspektiven auf Pädagogik, Lernpsychologie, Jugendalter und Zugang. Ergänzende Suche nach Gegenbefunden, Transfer, KI-Hilfe und Lernen ausserhalb der Schule. Suchbegriffe umfassten unter anderem «self-regulated learning training adolescents transfer», «retrieval practice distributed practice authentic school classrooms», «autonomy support adolescents», «help seeking intelligent tutor», «mental contrasting implementation intentions», «opt-in tutoring» und «music practice teenagers».

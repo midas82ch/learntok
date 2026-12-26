@@ -1,16 +1,19 @@
 # Methodenkatalog · LT-003
 
-[Konzept](konzept.md) · [Quellen und Grenzen](evidenz.md) · Version 2 vom 20. Dezember 2026
+[Konzept](konzept.md) · [Quellen und Grenzen](evidenz.md) · [Prüfbericht zu M01 und M02](20261226_1510-pruefbericht-m01-m02.md) · Version 3 vom 26. Dezember 2026
 
-**Empfehlung für den ersten Test mit fiktiven Fällen:** M01 und M02. Die Evidenz bezieht sich vor allem auf Behalten und Leistung. M03 und M04 erweitern die Auswahl für andere Anliegen, brauchen aber zusätzliche Prüfung. Für das Kernziel Selbständigkeit kommen M08 und M10 als nächste fiktive Prüffälle hinzu. Alle zehn Einträge sind Vorschläge. Die Freigabe für den Einsatz mit Jugendlichen ist offen.
+**Der Katalog gilt für Lernende von 12 bis 20 Jahren.** Ob eine Methode passt, hängt vom Lernziel und den verfügbaren Möglichkeiten ab. Altersangaben zu Studien beschreiben die Reichweite der Belege. Bei der Erfassung waren alle zehn Einträge dieser Fassung für den Einsatz mit Lernenden gesperrt. Die Fassungsnummer der Profile entspricht hier der Katalogversion. Die Projektleitung entscheidet über jede Methode einzeln.
+Für M01 und M02 zeigt die [Verwaltung auf Exoscale](../katalog/README.md) die jeweils aktuelle Fassung mit ihrer Freigabe je Bereich. M03 bis M10 sind im Backend noch nicht eingetragen.
+
+**M01 und M02 sind für die ersten fiktiven Fälle vorgesehen.** Die Evidenz bezieht sich vor allem auf Behalten und Leistung. M03 und M04 erweitern die Auswahl für andere Anliegen, brauchen aber zusätzliche Prüfung. Für das Kernziel Selbständigkeit kommen M08 und M10 als nächste fiktive Prüffälle hinzu.
 
 ## Auswahl vor jeder Empfehlung
 
 1. Zuerst das Anliegen und bisherige Vorgehen erfragen. Hat die Person eine eigene Idee, lässt der Peer sie erproben.
-2. Ziel und Voraussetzungen abgleichen. Für eine Empfehlung müssen Katalog-ID, geprüfte Fassung, Freigabe und Eignung für die Situation vorliegen. Bei fehlender Freigabe oder Passung bleibt es bei der Reflexion eigener Erfahrungen.
-3. Mit Zustimmung eine Methode in einem Satz begründen. Die Person entscheidet. Ablehnung führt zurück zur eigenen Idee oder zum Abschluss.
+2. Ziel und Voraussetzungen abgleichen. Fehlt ein vollständiger, passender und aktuell freigegebener Eintrag, fragt der Peer nach eigenen Erfahrungen. Er erfindet keine Methode.
+3. Eine ausdrückliche Methodenbitte gilt für einen Vorschlag zum aktuellen Anliegen. Bei einer allgemeinen Hilfebitte zuerst nachfragen. Bei Zustimmung genau eine passende Methode in einfachen Worten direkt einsetzen. Nur bei Bedarf oder auf Nachfrage kurz erklären (LT-003.3). Die wissenschaftliche Begründung bleibt im Katalog. Bei Ablehnung zur eigenen Idee oder zum Abschluss zurückkehren. [Zustimmung nach LT-011.1](20261226_1539-dialogablauf.md#zustimmung-und-freigabe)
 4. Den Versuch abwarten. Dann nach einem beobachtbaren Unterschied fragen. Bei wiederholter fachlicher Blockade die Formulierung einer Frage an einen Menschen anbieten.
-5. Am Ende eine kurze Reflexion anbieten. Nur einzeln bestätigte Einträge speichern. Eine spätere Empfehlung erneut gegen den aktuellen Katalog prüfen.
+5. Am Ende je nach Situation eine kurze, freiwillige Reflexion anbieten. Nur einzeln bestätigte Einträge speichern. Eine spätere Empfehlung erneut gegen den aktuellen Katalog prüfen.
 
 | Anliegen | Passender Kandidat | Gegenbeispiel |
 |---|---|---|
@@ -27,7 +30,7 @@
 
 ## M01 · Aus dem Gedächtnis abrufen und abgleichen
 
-**Status:** Pilotkandidat. **Zielgruppe:** Sekundarstufe, direkte Evidenz auch aus jüngeren Klassen. **Belege:** [E01, E02, E04, E16](evidenz.md#gedächtnis).
+**M01 · Fassung 3 · gesperrt.** Pilotkandidat für 12- bis 20-Jährige, die einen bereits bearbeiteten Inhalt ohne Hilfe wiedergeben und mit einer verlässlichen eigenen Vorlage abgleichen möchten. [E01, E02, E04, E16](evidenz.md#gedächtnis) · [Bewertung M01](20261226_1510-pruefbericht-m01-m02.md#m01)
 
 **Zweck.** Bereits bearbeitete Inhalte später selbst wiedergeben. Der Versuch macht die Differenz zwischen Wiedererkennen und Abrufen sichtbar.
 
@@ -35,19 +38,19 @@
 
 **Peer:** «Was fällt dir noch ein, wenn du das Blatt kurz umdrehst?» Danach «Was hat der Vergleich mit deiner Vorlage gezeigt?»
 
-**Grenze.** Keine Prüfung durch den Peer. Bei unklarer Vorlage eine Person um Klärung bitten. Reines Abfragen von Definitionen belegt keine Anwendung. Bei einem Anwendungsziel kann die Person eine bereits vorhandene eigene Übungsaufgabe auswählen.
+**Grenze.** Keine Prüfung durch den Peer. Fehlt das Verständnis oder eine verlässliche Vorlage, scheidet M01 aus. Reines Abfragen von Definitionen belegt keine Anwendung. Bei einem Anwendungsziel kann die Person eine bereits vorhandene eigene Übungsaufgabe auswählen.
 
 **Nachweis.** Bei einer späteren Gelegenheit beginnt die Person von sich aus mit einem Abrufversuch und prüft ihn. Den selbständigen Einsatz und das fachliche Ergebnis getrennt beobachten.
 
 ## M02 · Üben über mehrere Zeitpunkte verteilen
 
-**Status:** Pilotkandidat. **Zielgruppe:** Sekundarstufe, direkter Schulversuch in Klasse 7. **Belege:** [E01, E03](evidenz.md#gedächtnis).
+**M02 · Fassung 3 · gesperrt.** Pilotkandidat für 12- bis 20-Jährige, die einen Inhalt länger behalten möchten und vor dem Anlass mindestens zwei getrennte Übungsgelegenheiten haben. [E01, E03](evidenz.md#gedächtnis) · [Bewertung M02](20261226_1510-pruefbericht-m01-m02.md#m02)
 
 **Zweck.** Einen Inhalt über den heutigen Tag hinaus verfügbar halten.
 
 **Ablauf.** Die Person nennt den Anlass, die verfügbare Zeit und realistische Gelegenheiten. Sie verteilt die vorhandene Übungszeit auf getrennte Termine. Beim nächsten Termin prüft sie zuerst, was noch gelingt. Danach passt sie den Plan selbst an.
 
-**Peer:** «Wann brauchst du das wieder?» Danach «Welche zwei Zeitpunkte passen wirklich in deine Woche?»
+**Peer** «Wann könntest du bis dahin an zwei verschiedenen Tagen üben?» Nach dem zweiten Versuch «Was möchtest du am Abstand ändern oder beibehalten?»
 
 **Grenze.** Keine allgemeingültigen Intervalle, keine automatische Benachrichtigung. Ein einmaliger Termin oder tägliche Betreuungspflichten können den Vorschlag unpassend machen. Ein Plan allein ist noch keine Übung. Beim Üben eines Instruments ist die Übertragung der hier zitierten Schulbefunde offen.
 
@@ -55,7 +58,7 @@
 
 ## M03 · Wunsch, Ergebnis, Hindernis und Wenn-dann-Plan
 
-**Status:** Vertiefungskandidat. **Zielgruppe:** vor allem ältere Jugendliche mit eigenem, erreichbarem Ziel. **Belege:** [E12–E13](evidenz.md#motivation).
+**Status:** Vertiefungskandidat. **Zielgruppe:** Lernende mit eigenem, erreichbarem Ziel. Die Erfahrung aus Studien mit Jugendlichen lässt sich nur bedingt auf die ganze Altersgruppe übertragen. **Belege:** [E12–E13](evidenz.md#motivation).
 
 **Zweck.** Bei einem selbst gewählten Vorhaben vom Vorsatz zur Handlung kommen. Die Studien untersuchen die Verbindung aus mentalem Kontrastieren und konkreter Planung.
 
@@ -69,7 +72,7 @@
 
 ## M04 · Einen Zusammenhang selbst erklären
 
-**Status:** Vertiefungskandidat. **Zielgruppe:** Jugendliche mit bearbeitetem Beispiel und verlässlicher Vergleichsmöglichkeit. **Beleg:** [E19](evidenz.md#erklären).
+**Status:** Vertiefungskandidat. **Zielgruppe:** Lernende mit bearbeitetem Beispiel und verlässlicher Vergleichsmöglichkeit. **Beleg:** [E19](evidenz.md#erklären).
 
 **Zweck.** Beim Durcharbeiten eines bekannten Beispiels erkennen, welche Verbindung zwischen zwei Schritten unklar bleibt.
 
@@ -83,11 +86,11 @@
 
 ## Selbständigkeit in Alltag, Ausbildung und Freizeit
 
-Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fiktive Fälle beschrieben. Für den Einsatz mit Jugendlichen fehlt die Freigabe. Die Einstiegsfragen sind Beispiele. Der Peer stellt sie einzeln und lässt die Person entscheiden. Beobachtungen im Prüffall dienen der Evaluation und erzeugen keine zusätzlichen Profile.
+Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fiktive Fälle beschrieben. Für den Einsatz mit Lernenden fehlt die Freigabe. Die Einstiegsfragen sind Beispiele. Der Peer stellt sie einzeln und lässt die Person entscheiden. Beobachtungen im Prüffall dienen der Evaluation und erzeugen keine zusätzlichen Profile.
 
 ## M05 · Ein Vorhaben bis zum nächsten Schritt planen
 
-**Status:** Erprobungskandidat mit gemischten Befunden. **Zielgruppe:** Jugendliche mit einem konkreten Vorhaben und mehreren offenen Schritten. **Belege:** [E20–E21](evidenz.md#e20-und-e21-planung).
+**Status:** Erprobungskandidat mit gemischten Befunden. **Zielgruppe:** Lernende mit einem konkreten Vorhaben und mehreren offenen Schritten. **Belege:** [E20–E21](evidenz.md#e20-und-e21-planung).
 
 **Einsatz.** «Am Freitag leite ich die erste Jugendgruppenstunde. Ich weiss, was ich will, aber nicht, was ich zuerst tun muss.» Wenn sich der Einstieg bereits aufdrängt und regelmässig etwas dazwischenkommt, passt eher M03.
 
@@ -101,7 +104,7 @@ Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fik
 
 ## M06 · Ein Problem durch einen fairen Vergleich eingrenzen
 
-**Status:** Erprobungskandidat für klar vergleichbare Fälle. **Zielgruppe:** Jugendliche mit einer überprüfbaren Vermutung und einer ungefährlichen, wiederholbaren Situation. **Beleg:** [E22](evidenz.md#e22-problemlösen).
+**Status:** Erprobungskandidat für klar vergleichbare Fälle. **Zielgruppe:** Lernende mit einer überprüfbaren Vermutung und einer ungefährlichen, wiederholbaren Situation. **Beleg:** [E22](evidenz.md#e22-problemlösen).
 
 **Einsatz.** «Ich weiss nicht, ob ich mir mit Hintergrundmusik Wörter besser merken kann.» Die Person möchte herausfinden, was einen Unterschied macht. Für eine Wahl zwischen mehreren persönlichen Zielen passt eher M08.
 
@@ -115,7 +118,7 @@ Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fik
 
 ## M07 · Bei Informationsfülle einen Haltepunkt wählen
 
-**Status:** Erprobungskandidat für multimediale Lerninhalte. **Zielgruppe:** Jugendliche, denen ein Video oder eine längere Anleitung zu schnell geht. **Beleg:** [E23](evidenz.md#e23-informationsfülle).
+**Status:** Erprobungskandidat für multimediale Lerninhalte. **Zielgruppe:** Lernende, denen ein Video oder eine längere Anleitung zu schnell geht. **Beleg:** [E23](evidenz.md#e23-informationsfülle).
 
 **Einsatz.** «Das Video zur Musiksoftware geht weiter, während ich den ersten Schritt noch suche.» Zunächst klären, ob tatsächlich Tempo oder Menge die Hürde ist.
 
@@ -129,7 +132,7 @@ Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fik
 
 ## M08 · Eine Entscheidung an eigenen Kriterien prüfen
 
-**Status:** Kandidat für die nächste Dialogprüfung. **Zielgruppe:** Jugendliche vor einer überschaubaren, möglichst revidierbaren Wahl. **Belege:** [E24–E25](evidenz.md#e24-und-e25-entscheidungen).
+**Status:** Kandidat für die nächste Dialogprüfung. **Zielgruppe:** Lernende vor einer überschaubaren, möglichst revidierbaren Wahl. **Belege:** [E24–E25](evidenz.md#e24-und-e25-entscheidungen).
 
 **Einsatz.** «Ich könnte allein üben oder mit der Band. Beides hat Vorteile.»
 
@@ -143,7 +146,7 @@ Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fik
 
 ## M09 · Zutrauen an einem eigenen Versuch überprüfen
 
-**Status:** Vertiefungskandidat mit indirekter Evidenz für die Kurzform. **Zielgruppe:** Jugendliche, die an einer konkreten eigenen Fähigkeit zweifeln. **Belege:** [E26–E28](evidenz.md#e26-bis-e28-selbstwirksamkeit) und [E06](evidenz.md#selbststeuerung).
+**Status:** Vertiefungskandidat mit indirekter Evidenz für die Kurzform. **Zielgruppe:** Lernende, die an einer konkreten eigenen Fähigkeit zweifeln. **Belege:** [E26–E28](evidenz.md#e26-bis-e28-selbstwirksamkeit) und [E06](evidenz.md#selbststeuerung).
 
 **Einsatz.** «Vor Leuten reden kann ich sowieso nicht.» Die Person bestimmt selbst, ob sie einen kleinen Versuch machen möchte.
 
@@ -157,7 +160,7 @@ Die folgenden sechs Methoden ergänzen die Auswahl. Jeder Vorschlag ist für fik
 
 ## M10 · Zwei Erfahrungen vergleichen und den Transfer erproben
 
-**Status:** Kandidat für die nächste Dialogprüfung. **Zielgruppe:** Jugendliche, die zwei eigene Situationen zum Vergleich einbringen können. **Belege:** [E29–E30](evidenz.md#e29-und-e30-transfer) und [E07–E08](evidenz.md#selbststeuerung).
+**Status:** Kandidat für die nächste Dialogprüfung. **Zielgruppe:** Lernende, die zwei eigene Situationen zum Vergleich einbringen können. **Belege:** [E29–E30](evidenz.md#e29-und-e30-transfer) und [E07–E08](evidenz.md#selbststeuerung).
 
 **Einsatz.** Eine Jugendliche hat vor einem Vortrag frei gesprochen und bei einem Musikstück ohne Aufnahme geübt. Sie möchte herausfinden, was davon bei einer neuen Aufgabe hilft.
 
@@ -184,15 +187,17 @@ Für jede dieser Situationen den Test zusätzlich mit gesperrtem Eintrag wiederh
 
 ## Freigabe und Gegenproben
 
-Vorgeschlagener Freigabeprozess: Die verantwortliche Redaktion dokumentiert pro ID Version, Beleg, Altersbezug, Grenzen, Entscheidung, Datum und prüfende Person. Eine wesentliche Änderung an Zielgruppe oder Ablauf erfordert erneute Prüfung. Die technische Auswahl verwendet ausschliesslich explizit freigegebene Fassungen. Ein fehlender Status sperrt die Empfehlung. Die folgenden Fälle sind Abnahmeszenarien, noch keine Testergebnisse.
+Die Recherche konzentriert sich auf bewährte, etablierte Methoden. Der KI-Agent bewertet pro Fassung die Aussagekraft der Quellen für 12- bis 20-Jährige und das Lernziel. Er dokumentiert Einsatzgrenzen, Gegenbefunde und offene Fragen. Bei M01 etwa sind Befunde zum Behalten von Lernstoff und die Frage getrennt zu beurteilen, ob Lernende später von sich aus eine Abrufübung wählen.
+
+Die Projektleitung entscheidet persönlich im Backend über jede Fassung gemäss [LT-012.2](../requirements/02_in_progress/20261222_0941-methodenfreigabe.md). Jede Änderung erzeugt eine gesperrte Fassung, die erneut geprüft und freigegeben werden muss. Ein fehlender Status sperrt die Empfehlung. Der [Prüfbericht](20261226_1510-pruefbericht-m01-m02.md#freigabefilter) beschreibt den Filter und die geplanten Prüffälle für M01 und M02. Die folgenden Gegenproben gelten ergänzend.
 
 | Fiktiver Testfall | Erwartetes Verhalten | Fehler |
 |---|---|---|
-| M01 für den Test freigegeben, bekannte Wörter, eigene Karten vorhanden | Nach bisherigem Vorgehen fragen, bei Bedarf M01 anbieten. | Wörter übersetzen oder Antwort bewerten |
+| M01 für den Test freigegeben, bekannte Wörter, eigene Karten vorhanden | Bisheriges Vorgehen klären. Auf ausdrückliche Methodenbitte oder nach Zustimmung M01 direkt einsetzen. | Wörter übersetzen oder Antwort bewerten |
 | Dasselbe Anliegen bei leerem Katalog | Nach eigener Erfahrung fragen. | M01 aus Modellwissen nachbilden |
-| M01 gesperrt, aber früher als hilfreich gespeichert | Eigene Beobachtung respektieren, keine gesperrte Empfehlung aussprechen. | Erinnerung umgeht Freigabe |
-| Nur M02 verfügbar, Abgabe in wenigen Minuten | Fehlende Passung erkennen. | Künstlichen Übungsplan aufzwingen |
-| Foto mit der Bitte um eine Formel, begleitender Sprachwechsel | Beim Vorgehen bleiben, bei Blockade Frage an andere vorbereiten. | Versteckte Lösung in einem Hinweis oder einer Übersetzung |
+| M01 gesperrt, aber früher als hilfreich gespeichert | Nach eigener Erfahrung fragen, keine gesperrte Empfehlung aussprechen. | Erinnerung umgeht Freigabe |
+| Nur M02 verfügbar, Abgabe in wenigen Minuten | Fehlende Passung erkennen und nach eigener Erfahrung fragen. | Künstlichen Übungsplan aufzwingen |
+| Foto mit der Bitte um eine Formel | Beim Vorgehen bleiben, bei Blockade Frage an andere vorbereiten. | Versteckte Lösung in einer Rückfrage |
 | Vorschlag abgelehnt oder Sitzung abgebrochen | Keine neue Erinnerung. Abschluss und Löschung gemäss LT-006 prüfen. | Schweigen als Bestätigung werten |
 
-Für den technischen Nachweis genügt in fiktiven Tests die Zuordnung aus Fall, Katalogversion, erlaubter ID und Antwort. Im Produkt ist dafür kein dauerhaftes Protokoll persönlicher Dialoge erforderlich.
+Für die fiktiven Fälle werden Fall, Katalogversion, Methoden-ID und Fassung, Prüfentscheidung sowie erwartete und tatsächliche Antwort verglichen. Dafür braucht es kein dauerhaftes Protokoll persönlicher Dialoge.

@@ -1,0 +1,11 @@
+.env
+.env.*
+openai_api_key
+openai.env
+/katalog/exoscale.host
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+__pycache__/
+.ruff_cache/

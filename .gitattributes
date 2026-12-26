@@ -1,0 +1,8 @@
+deployment/*.py text eol=lf
+deployment/*.conf text eol=lf
+deployment/*.service text eol=lf
+deployment/*.sh text eol=lf
+katalog/*.py text eol=lf
+katalog/*.sql text eol=lf
+katalog/*.json text eol=lf
+Methodenkatalog.cmd text eol=crlf

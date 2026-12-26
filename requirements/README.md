@@ -1,50 +1,66 @@
-# LearnTok · Review der Anforderungen
+# LearnTok · Anforderungen und Projektstand
 
-**Entscheidungsentwurf vom 22. Dezember 2026.** Die [Produktvision](../README.md) beschreibt das Zielbild. Umfang, Reihenfolge und Aufwand sind Vorschläge. F1 bis F28 verweisen auf die Fragen im Projektgespräch.
+**Stand vom 26. Dezember 2026.** Die [Produktvision](../README.md) beschreibt das Zielbild. 17 aktive Anforderungen sind inhaltlich freigegeben. Reihenfolge und Aufwand sind Vorschläge. Die technische Abnahme steht aus. F1 bis F28 verweisen auf die Fragen im Projektgespräch.
+
+**Zielgruppe aller Anforderungen und Projektphasen sind 12- bis 20-Jährige.** Vom ersten Prototyp bis zur Abnahme berücksichtigen wir Jugendliche und junge Erwachsene in Schule, Ausbildung, Studium, Beruf, Freizeit und Alltag.
+
+## Stand nach RDD
+
+**12 in Arbeit, 5 geplant, 0 abgenommen.** [LT-010](04_archived/20261220_1222-rueckblick.md) ist in LT-004.4 aufgegangen und bleibt ausserhalb der Zählung. Die Freigabe der Anforderungen ist von der persönlichen Freigabe einer Methodenfassung und der Freigabe für den Pilot getrennt.
+
+**Auf Exoscale vorhanden** sind der manuelle [API-Prüfdienst](../deployment/20261226_1534-integrationslauf.md) und der [SQLite-Methodenkatalog](../katalog/README.md). Die Verwaltung läuft auf dem Arbeitsplatz der Projektleitung. Die Lernoberfläche und der durchgängige Dialog fehlen noch.
+
+**Als Nächstes** prüft die Projektleitung M01 und M02 jeweils in Fassung 3 für fiktive Fälle. Für LT-003, LT-011 und LT-012 die aktuelle Freigabe und die einmalige Zustimmung im selben Dialog prüfen. Bei ausbleibender Freigabe lässt sich der Sperrfall bereits mit fiktiven Daten prüfen. Für den Einsatz mit Lernenden ist keine Fassung freigegeben.
+
+| Zählweise | Geplant | In Arbeit | Erfolgreich | Fehlgeschlagen |
+|---|---:|---:|---:|---:|
+| Aufgaben der 17 aktiven Anforderungen | 19 | 8 | 7 | 0 |
+
+Zwei von 57 Akzeptanzkriterien sind belegt und abgehakt, LT-003.1 und LT-012.1. Die Prozentwerte beziehen sich auf vollständig erledigte Aufgaben je Anforderung. Bei zwei Aufgaben entspricht ein fertiger Entwurf 50 %. Teilnachweise in einer laufenden ersten Aufgabe ergeben 0 %. Die Werte messen weder die Einsatzbereitschaft noch die pädagogische Wirkung.
 
 ## Was soll der erste Pilot zeigen?
 
-Ein Jugendlicher findet mit LearnTok eine eigene Strategie. Bei einer neuen Herausforderung kann er selbst einen ersten Schritt wählen, seine Wahl begründen und sie bei Bedarf ändern. Auch gezieltes Hilfeholen kann selbständig sein.
+Lernende finden mit LearnTok eine eigene Strategie. Bei einer neuen Herausforderung können sie selbst einen ersten Schritt wählen, ihre Wahl begründen und sie bei Bedarf ändern. Auch gezieltes Hilfeholen kann selbständig sein.
 
-**Vorgeschlagener MVP** für 12- bis 16-Jährige innerhalb der Zielgruppe 12–20. Eine kostenlose PWA führt vom eigenen Anliegen über einen kurzen Textdialog und die Wahl einer geprüften Methode zur Reflexion. Die Lernenden entscheiden einzeln, welche Erfahrungen lokal bleiben. Wir prüfen den Sprachwechsel zunächst an Deutsch und Albanisch. Der Zugang bleibt unabhängig von Schule, Eltern und Konto.
-
-**Reihenfolge** zuerst zwei Methoden recherchieren und den Dialog auf Papier prüfen. Danach die PWA mit Sprachwechsel, Reflexion, Gedächtnis und Löschung zusammensetzen. Erst nach den unten genannten Prüfungen folgt ein Pilot mit Jugendlichen.
+**MVP für 12- bis 20-Jährige.** Eine kostenlose PWA führt vom eigenen Anliegen über Text oder Sprachdialog zur eigenen Strategiewahl. Die Reflexion ist situativ und freiwillig. Die Lernenden entscheiden einzeln, welche Erfahrungen lokal bleiben. LearnTok verwendet ausschliesslich Deutsch. Der Zugang bleibt unabhängig von Schule, Eltern und Konto.
 
 ## Prioritäten und Abhängigkeiten
 
-| ID | Was die Lernenden können sollen | Etappe | Benötigt | Fragen |
-|---|---|---|---|---|
-| [LT-001](01_pending/20261220_0807-hausaufgaben-einstieg.md) | Einen eigenen Einstieg finden | MVP | LT-003 | F4–8, F11–14 |
-| [LT-002](01_pending/20261220_1222-zugang.md) | Kostenlos und anonym starten | MVP | keine | F1, F3, F5, F21–22 |
-| [LT-003](02_in_progress/20261220_1222-methodenkatalog.md) | Lernmethoden nachvollziehbar auswählen | MVP | keine | F11, F25–26 |
-| [LT-004](01_pending/20261220_1222-reflexion.md) | Motivation und Strategie reflektieren | MVP | LT-001 | F6, F7, F16–17, F28 |
-| [LT-005](01_pending/20261220_1222-lerngedaechtnis.md) | Eigene Strategien wiederverwenden | MVP | LT-004 | F8–10, F15, F23–24 |
-| [LT-006](01_pending/20261220_1222-sitzungsende.md) | Sitzungsdaten löschen | MVP | LT-005 | F8–9, F15, F24 |
-| [LT-007](01_pending/20261220_1222-sprachwechsel.md) | Sprache frei wechseln | MVP | LT-001 | F20 |
-| [LT-008](01_pending/20261220_1222-medien.md) | Lernanliegen vielfältig einbringen | Ausbau | LT-001, LT-006, LT-007 | F19–20 |
-| [LT-009](01_pending/20261220_1222-geraetewechsel.md) | Strategien freiwillig mitnehmen | Später | LT-005, LT-006 | F21–24 |
-| [LT-010](01_pending/20261220_1222-rueckblick.md) | Fortschritt gelegentlich reflektieren | Später | LT-004, LT-005 | F6, F18 |
-| [LT-011](01_pending/20261222_0941-dialogsteuerung.md) | Die Richtung selbst bestimmen | Prototyp | LT-003 | F6–7, F11–14, F17 |
-| [LT-012](01_pending/20261222_0941-methodenfreigabe.md) | Geprüfte Methoden bereitstellen | Prototyp | LT-003 | F25–26 |
-| [LT-013](01_pending/20261222_0941-jugendschutz.md) | Persönliche Grenzen kontrollieren | Pilot | LT-005, LT-006 | F7–10, F15, F23–24 |
-| [LT-014](01_pending/20261222_0941-kritische-inhalte.md) | Hilfe bei kritischen Situationen finden | Pilot | LT-013 | Schutzkonzept |
-| [LT-015](01_pending/20261222_0941-zugaenglichkeit.md) | Die App eigenständig bedienen | Pilot | LT-002, LT-007 | F1, F19–22 |
-| [LT-016](01_pending/20261222_0941-antwortqualitaet.md) | Pädagogische Grenzen überprüfen | Pilot | LT-001, LT-004, LT-007, LT-011, LT-012, LT-014 | F6–7, F13–14, F20, F25 |
-| [LT-017](01_pending/20261222_0941-betrieb.md) | Kostenlosen Betrieb begrenzen und absichern | Pilot | LT-002, LT-006 | F1, F21–24 |
-| [LT-018](01_pending/20261222_0941-informationssicherheit.md) | Sitzungen und Zugriffe trennen | Pilot | LT-002, LT-006, LT-012 | F9, F15, F23–24 |
+| ID | Ziel | RDD-Stand | Nachweis und nächster Schritt | Etappe | Benötigt | Fragen |
+|---|---|---|---|---|---|---|
+| [LT-001](02_in_progress/20261220_0807-hausaufgaben-einstieg.md) | Einen eigenen Einstieg finden | In Arbeit · 50 % | Einstieg und Blockade entworfen. Transfer ohne Hinweis prüfen. | MVP | LT-003 | F4–8, F11–14 |
+| [LT-002](01_pending/20261220_1222-zugang.md) | Kostenlos und anonym starten | Geplant · 0 % | Öffentliche Lernoberfläche und installierbare PWA fehlen. | MVP | keine | F1, F3, F5, F21–22 |
+| [LT-003](02_in_progress/20261220_1222-methodenkatalog.md) | Lernmethoden nachvollziehbar auswählen | In Arbeit · 50 % | Drei Aktionen geprüft. Freigaben und Antworttexte im Dialog prüfen. | MVP | keine | F11, F25–26 |
+| [LT-004](02_in_progress/20261220_1222-reflexion.md) | Motivation und Strategie reflektieren | In Arbeit · 0 % | Gesprächsschritte vorhanden. Motivation und Rückblick ausarbeiten. | MVP | LT-001 | F6, F7, F16–18, F28 |
+| [LT-005](01_pending/20261220_1222-lerngedaechtnis.md) | Eigene Strategien wiederverwenden | Geplant · 0 % | Lokale Ansicht und Einzelbestätigung fehlen. | MVP | LT-004 | F8–10, F15, F23–24 |
+| [LT-006](01_pending/20261220_1222-sitzungsende.md) | Sitzungen fortsetzen und nach dem Ende löschen | Geplant · 0 % | Geschützten Mindeststand und Löschweg festlegen. | MVP | LT-005 | F8–9, F15, F24 |
+| [LT-007](02_in_progress/20261220_1222-deutsch.md) | Lernbegleitung ausschliesslich auf Deutsch | In Arbeit · 50 % | Sprachregeln festgelegt. Text und Sprache im Lernablauf prüfen. | MVP | LT-001 | F20 |
+| [LT-008](01_pending/20261220_1222-medien.md) | Lernanliegen vielfältig einbringen | Geplant · 0 % | Sprachkanal und Kanalwechsel fehlen. | MVP (Text und Sprache) | LT-001, LT-006, LT-007 | F19–20 |
+| [LT-009](01_pending/20261220_1222-geraetewechsel.md) | Strategien freiwillig mitnehmen | Geplant · 0 % | Geräte schützen, Widerruf und Konflikte klären. | MVP | LT-005, LT-006 | F21–24 |
+| [LT-011](02_in_progress/20261222_0941-dialogsteuerung.md) | Die Richtung selbst bestimmen | In Arbeit · 50 % | Dialogregeln entworfen. Zustimmung und aktuelle Freigabe verbinden. | Prototyp | LT-003 | F6–7, F11–14, F17 |
+| [LT-012](02_in_progress/20261222_0941-methodenfreigabe.md) | Geprüfte Methoden bereitstellen | In Arbeit · 50 % | Verwaltung eingerichtet. Persönliche Entscheidung und Dialogabgleich offen. | Prototyp | LT-003 | F25–26 |
+| [LT-013](02_in_progress/20261222_0941-jugendschutz.md) | Persönliche Grenzen kontrollieren | In Arbeit · 0 % | Modi beschrieben. Hinweise und lokalen Zugriff ausarbeiten. | MVP | LT-005, LT-006 | F7–10, F15, F23–24 |
+| [LT-014](02_in_progress/20261222_0941-kritische-inhalte.md) | Grenzen der Lernbegleitung erkennen | In Arbeit · 50 % | Ersatztexte entworfen. Vier Situationen in beiden Kanälen prüfen. | MVP | LT-013 | Schutzkonzept |
+| [LT-015](02_in_progress/20261222_0941-zugaenglichkeit.md) | Die App eigenständig bedienen | In Arbeit · 0 % | Verwaltung teilweise geprüft. Lernoberfläche und Screenreader offen. | MVP | LT-002, LT-007 | F1, F19–22 |
+| [LT-016](02_in_progress/20261222_0941-antwortqualitaet.md) | Pädagogische Grenzen überprüfen | In Arbeit · 50 % | Acht Grundfälle zugeordnet. Unabhängige Prüfläufe fehlen. | MVP | LT-001, LT-004, LT-007, LT-011, LT-012, LT-014 | F6–7, F13–14, F20, F25 |
+| [LT-017](02_in_progress/20261222_0941-betrieb.md) | Kostenlosen Betrieb begrenzen und absichern | In Arbeit · 0 % | API-Verbrauch erfasst. Budgetreservierung und Lastprüfung offen. | MVP | LT-002, LT-006 | F1, F21–24 |
+| [LT-018](02_in_progress/20261222_0941-informationssicherheit.md) | Sitzungen und Zugriffe trennen | In Arbeit · 0 % | Dienstzugriffe teilweise geprüft. Sitzungstrennung und Löschbelege offen. | MVP | LT-002, LT-006, LT-012 | F9, F15, F23–24 |
 
-F2 und F28 betreffen die Wirkung des gesamten Projekts. F27 prägt alle Dialoge. Erkenntnisse zur KI-Kompetenz (F10) sind ein möglicher Nebeneffekt. LT-003 ist in Arbeit. Die [pädagogische Grundlage](../paedagogik/konzept.md) liegt vor. Die übrigen 17 Einträge sind geplant. Die Aufwände beziehen sich auf einzelne Arbeitspakete. Für die integrierte App, Fachprüfung und Pilotbegleitung fehlt noch eine belastbare Schätzung.
+F2 und F28 betreffen die Wirkung des gesamten Projekts. F27 prägt alle Dialoge. Erkenntnisse zur KI-Kompetenz (F10) sind ein möglicher Nebeneffekt.
+
+**Aufwand.** Die ursprünglichen Schätzungen für die aktiven Arbeitspakete ergeben zusammen 116 h 45 min bis 139 h 45 min. Rund 64 Minuten sind für LT-003, LT-011 und LT-012 erfasst. Gemeinsam genutzte Entwürfe und Nachweise werden nicht mehrfach als Arbeitszeit verbucht. Für die integrierte App, Fachprüfung und Pilotbegleitung fehlt eine belastbare Gesamtschätzung.
 
 ## Entwicklungsstart und Pilotentscheid
 
-LT-011 bis LT-018 sind Vorschläge aus der Lückenanalyse. Die Spalte «Benötigt» gilt für die Abnahme. Die Ausarbeitung fiktiver Fälle kann sofort beginnen. Die Bezeichnungen Prototyp und Pilot markieren den frühesten Einsatz der ergänzenden Anforderungen.
+LT-011 und LT-012 werden bereits im Prototyp benötigt und gelten auch im MVP. Die Spalte «Benötigt» gilt für die Abnahme. Die Ausarbeitung fiktiver Fälle kann sofort beginnen. Die Bezeichnungen Prototyp und Pilot markieren den frühesten Einsatz der ergänzenden Anforderungen.
 
-1. **Erster Durchlauf mit Testdaten.** LT-002, LT-003, LT-011 und LT-012 zusammen vorbereiten. Wie bei Vesta liegt die Entscheidung über erlaubte Aktionen in prüfbaren Regeln. Die erste Version simuliert die KI lokal. Testfreigaben für M01 und M02 bleiben auf fiktive Fälle beschränkt.
-2. **Durchgängiger Prototyp.** LT-001 und LT-004 bis LT-007 ergänzen. Die Prüffälle aus LT-016 von Beginn an mitführen. Beispiel «Ich kenne die Wörter nur mit Blatt». Eine Strategie erst nach Zustimmung anbieten, eigene Erprobung abwarten, Reflexion ermöglichen, zwei Erinnerungen einzeln prüfen, nur die bestätigte behalten und die Rohdaten löschen. Gegenprobe mit gesperrter Methode und erneuter Lösungsbitte.
-3. **Vor externer KI.** Anbieter, Datenwege, Löschfristen, Budget und Betriebsverantwortung klären. LT-017 und LT-018 zunächst mit Testdaten prüfen.
-4. **Vor dem Jugendpilot.** Verantwortliche für Methodenfreigabe, Datenschutz und Schutzreaktionen benennen. Pilotgruppe, Sprachen und Einwilligungsprozess vereinbaren. LT-013 bis LT-016 einschliesslich Hilfswegen und barrierearmer Bedienung abnehmen. Bis dahin ausschliesslich fiktive Fälle verwenden.
+1. **Erster API-Lauf durchgeführt.** P01, P03 und P05 wurden mit fiktiven deutschen Eingaben je einmal über die echte OpenAI Responses API geprüft. Im [Prüfprogramm](../deployment/check_openai.py) waren Zustimmung und Testfreigaben vorgegeben. Die Projektleitung kontrolliert CHF 50 pro Monat selbst. Der Schlüssel liegt auf Exoscale. Die Sperre bei fehlendem Budget und die Reservierung bei parallelen Aufrufen bleiben nachzuweisen.
+2. **Erster Prototyp.** LT-002, LT-003, LT-011 und LT-012 zusammenführen. Das Modell schlägt vor, das Harness entscheidet. Die persönliche Freigabe gilt je Fassung und Bereich. Bei allgemeiner Hilfebitte vor dem Vorschlag nachfragen. Bei ausdrücklicher Methodenbitte genügt diese für genau einen passenden Vorschlag.
+3. **Durchgängiger Prototyp.** LT-001 und LT-004 bis LT-007 ergänzen. Die Prüffälle aus LT-016 von Beginn an mitführen. Beispiel «Ich kenne die Wörter nur mit Blatt». Eine ausdrückliche Methodenbitte als Zustimmung zu einem Vorschlag berücksichtigen, sonst zuerst nachfragen, eigene Erprobung abwarten, Reflexion ermöglichen, im persönlichen Modus zwei Strategieeinträge einzeln prüfen, nur den bestätigten behalten und die Rohdaten nach Abschluss löschen. Im Gastmodus keine dauerhaften Einträge anlegen. Gegenprobe mit gesperrter Methode und erneuter Lösungsbitte.
+   Vor dem Einsatz mit echten Daten Anbieteraufbewahrung, Löschfristen und Schutzvorgaben klären. LT-017 und LT-018 zunächst mit fiktiven Daten prüfen.
+4. **Vor dem Pilot mit 12- bis 20-Jährigen.** Die Projektleitung gibt die vorgesehenen Methodenfassungen persönlich im Backend frei (LT-012.2). Verantwortliche für Datenschutz und Schutzreaktionen benennen. Pilotgruppe und Einwilligungsprozess vereinbaren. LT-013 bis LT-018 bereits im MVP abnehmen. Barrierefreiheit (LT-015) gilt ab dem MVP für alle Funktionen. Der unabhängige KI-Testagent prüft die Dialoge. Ein separater KI-Sicherheitsagent prüft regelmässig LT-018. Ein Mensch kontrolliert Stichproben und alle Auffälligkeiten. Bis dahin ausschliesslich fiktive Fälle verwenden.
 
-Die Wahl des persönlichen Gerätemodus, die Zahl der Prüfläufe und die Aufwandsschätzungen sind Vorschläge für das Review. Eine erfolgreiche technische Prüfung allein belegt keine pädagogische Wirkung.
+Der Gastmodus ist Standard. LT-016 verlangt mindestens drei Durchläufe je Fall und Änderung. Eine erfolgreiche technische Prüfung allein belegt keine pädagogische Wirkung.
 
 ## Erster Praxistest · Von der Schule in die Freizeit
 
@@ -53,27 +69,41 @@ Die Wahl des persönlichen Gerätemodus, die Zahl der Prüfläufe und die Aufwan
 3. **Transfer.** Später möchte sie ein Musikstück einstudieren. Die Testleitung fragt vor jedem Hinweis «Wie würdest du anfangen und warum?» Sie darf die Strategie anpassen oder eine andere wählen.
 4. **Auswertung.** Selbständig bedeutet, dass sie einen Schritt begründet oder gezielt eine offene Frage formuliert. Mit Hilfe bedeutet, dass sie dafür einen Impuls braucht. Einen Abbruch separat erfassen. Prüfen, ob sie später selbst beurteilen kann, was gewirkt hat.
 
+Denselben Ablauf prüfen wir beispielsweise mit einem fiktiven 20-Jährigen, der eine Präsentation im Lehrbetrieb vorbereitet und später ein Vereinstreffen organisiert. Entscheidend ist in beiden Fällen, wie die Person ohne Hinweis beginnt.
+
 Die Beispiele dienen dem Test. Im Einsatz bestimmen die Lernenden den Inhalt. Eine gelungene zweite Aufgabe ist ein frühes Signal. Das Halbjahresziel prüfen wir später durch freiwillige Rückmeldung und eine neue selbst gewählte Situation. Ausbleibende Nutzung allein lässt Erfolg und Frust offen. Die gesellschaftliche Wirkung bleibt eine Hypothese.
 
-## Widersprüche und offene Entscheidungen
+## Entscheidungen und offene Punkte
 
-| Spannungsfeld | Vorschlag zur Klärung |
+| Thema | Festlegung oder offener Punkt |
 |---|---|
 | LT-001 umfasste einen 45-Minuten-Entwurf und die ganze App. | Den Dialog separat schätzen. Die bisherigen Gesamtprüfungen auf LT-002 bis LT-008 verteilen. |
-| Breiter Zugang und Start mit Text | Mit Jugendlichen prüfen, wer beim Tippen ausgeschlossen wird. Bei relevanter Hürde Sprachdialog aus LT-008 vorziehen. |
-| Verbindliche Abschlussreflexion und Selbstbestimmung | Der Peer fragt immer. Die Antwort bleibt freiwillig. Für unerwartetes Schliessen müssen wir eine Löschfrist festlegen. |
-| Erinnerungen auf gemeinsam genutzten Geräten | Vor dem Pilot klären, wie Jugendliche lokale Einträge schützen und entfernen können. Gastbetrieb ohne dauerhafte Einträge ermöglichen. |
-| Proaktiver Peer und Führung durch Lernende | Im Pilot nur im laufenden Dialog reagieren und Impulse geben. Auslöser für spätere Erinnerungen offenlassen. |
-| Wissenschaftlicher Katalog und individuelle Lernwege | Eigene Ideen der Jugendlichen zulassen. Empfehlungen des Peers brauchen Quelle und Freigabe. Wer freigibt und welche Belege genügen, ist offen. |
+| Breiter Zugang | Text und Sprache im MVP prüfen. Fotos und Dokumente bleiben optional. |
+| Unterbrechung und Abschluss | Nach einer Pause, Verbindungsverlust oder Schliessen der App kann die berechtigte Person jederzeit fortsetzen (LT-006.4). Abschluss oder ausdrücklicher Abbruch lösen die Löschung aus. Die Reflexion ist freiwillig. |
+| Erinnerungen auf gemeinsam genutzten Geräten | Vor dem Pilot klären, wie Lernende lokale Einträge schützen und entfernen können. Gastbetrieb ohne dauerhafte Einträge ermöglichen. |
+| Rückkehr zum Lernen | Die Lernenden entscheiden selbst, wann sie fortsetzen. Keine Erinnerungen ausserhalb des Dialogs (LT-011.4). Bestätigte Strategieeinträge bleiben davon unabhängig (LT-005). |
+| Wissenschaftlicher Katalog und individuelle Lernwege | Eigene Ideen der Lernenden zulassen. Für Empfehlungen recherchiert der KI-Agent bewährte, etablierte Methoden (LT-003). Er bewertet die Belege und dokumentiert Unsicherheiten. Die Projektleitung entscheidet im Backend je Fassung über die Freigabe (LT-012.2). |
 | Hilfe bei Frust trotz fehlender Methode | Fehlt ein Katalogtreffer, nach eigenen Erfahrungen fragen. Bei anhaltender Blockade gemeinsam eine konkrete Frage an eine Person formulieren. |
 
-## Was vor einem Pilot mit Jugendlichen noch fehlt
+## Was vor einem Pilot mit 12- bis 20-Jährigen noch fehlt
 
-- **Pädagogik** · Methoden mit Quellen und Altersbezug prüfen. Dialoge in beiden Sprachen auf Augenhöhe, fachliche Grenzen und nachlassende Hilfe prüfen.
-- **Betrieb** · Verantwortliche, Kostenrahmen, KI-Anbieter und Finanzierung des kostenlosen Zugangs festlegen.
+- **Pädagogik** · Methoden mit Quellen und Altersbezug prüfen. In den deutschen Dialogen Ton, fachliche Grenzen und nachlassende Hilfe prüfen.
+- **Betrieb** · Die Projektleitung kontrolliert CHF 50 monatliches OpenAI-API-Budget. Gesamtfinanzierung, technische Ausgabengrenze und Betriebsvertretung bleiben offen.
 - **Schutz** · Datenschutz, Jugendschutz, Umgang mit sensiblen Anliegen und Einwilligung für den Pilot klären. Die Löschung bei Abbruch und über alle Dienste nachweisen.
-- **Abnahme** · LT-001 bis LT-007 und LT-011 bis LT-018 gemeinsam im Browser und installiert prüfen. Keine fachlichen Lösungen, ungefragten Erinnerungen oder verbliebenen Rohdaten in den Prüffällen zulassen.
+- **Abnahme** · LT-001 bis LT-009 und LT-011 bis LT-018 gemeinsam im Browser und installiert prüfen. Keine fachlichen Lösungen, ungefragten Erinnerungen oder verbliebenen Rohdaten in den Prüffällen zulassen.
+
+## Datenhaltung für den Pilotbetrieb
+
+- **LT-012 und LT-017** · Auf der Exoscale Micro speichert SQLite Methodenfassungen und Freigabeentscheidungen. [Betrieb und offene Messungen](02_in_progress/20261222_0941-betrieb.md#datenhaltung-auf-der-exoscale-micro) beschreiben die Grenzen des bisherigen Nachweises.
+- **LT-005, LT-009 und LT-013** · Bestätigte Strategien bleiben standardmässig lokal im persönlichen Modus. Der freiwillige Geräteabgleich mit verschlüsselten Einträgen und widerrufbaren Geräteberechtigungen ist geplant. Die pseudonyme Kennung allein gewährt keinen Zugriff.
+- **LT-006, LT-011 und LT-018** · Der geschützte Stand zur Fortsetzung ist separat zu definieren. Keine proaktiven Erinnerungen und keine dauerhafte Ablage der Rohdialoge. Löschung nach Abschluss oder ausdrücklichem Abbruch, einschliesslich Wiederherstellung aus Sicherungen und Aufbewahrung beim Anbieter, bleibt nachzuweisen.
 
 ## Nachweisstand
 
-Die bisherigen Dialog-, Sprach-, Medien-, Katalog- und Löschkriterien sind auf die verlinkten Anforderungen verteilt. Die Nachweise unter Task 2 sind geplant. Produktprüfungen und Wirkungsmessung stehen aus. Es gibt bisher nur Projektdokumente. Context7 und Playwright MCP standen für diese Erhebung nicht zur Verfügung.
+Der [Architekturentwurf für den Exoscale-Pilot](../architektur/20261226_1411-pilotarchitektur.md) ordnet das Harness, den verschlüsselten Sync und die getrennten Prüfungen den LT-Kriterien zu. Die [erste Prüfung der echten API](../deployment/20261226_1534-integrationslauf.md) bestätigt drei Aktionsentscheidungen. Anbieteraufbewahrung, Sprachdialog, Geräteberechtigungen und vollständige Abnahme bleiben offen.
+
+Für [LT-003](02_in_progress/20261220_1222-methodenkatalog.md) liegen der [Prüfbericht zu M01 und M02](../paedagogik/20261226_1510-pruefbericht-m01-m02.md) und fiktive Fälle mit erwarteten Reaktionen vor. Persönliche Freigaben im Backend (LT-012.2), technische Abnahme und Wirkungsmessung stehen aus. Der [API-Prüflauf](../deployment/README.md) deckt einen Ausschnitt der Textfälle ab.
+
+Für [LT-012](02_in_progress/20261222_0941-methodenfreigabe.md) sind M01 und M02 in Fassung 3 auf Exoscale eingespielt. [Verwaltung und Entscheidungsablauf](../katalog/README.md) sowie [Prüfprotokoll](../katalog/20261226_1550-pruefprotokoll.md) sind verfügbar. Beide Bereiche waren bei der Kontrolle gesperrt. Die Einbindung in den laufenden Lerndialog steht aus.
+
+**Änderungen beim Abgleich vom 26. Dezember 2026.** Die Entwürfe zu Einstieg, Sprache, Schutzantworten und Qualitätsprüfung sind als erste Aufgabe von LT-001, LT-007, LT-014 und LT-016 verknüpft. Vorarbeiten zu Reflexion, persönlichen Grenzen, Zugänglichkeit, Betrieb und Zugriffsschutz sind als Teilstände erfasst. Die [Dialogbeispiele D01–D11](../paedagogik/20261226_1539-dialogablauf.md#nachweise-für-die-abnahme) und [Methodenfälle P01–P09](../paedagogik/20261226_1510-pruefbericht-m01-m02.md#prüffälle) beschreiben Erwartungen. Für den Statusabgleich wurden vorhandene Nachweise ausgewertet. Context7 war nicht verfügbar. Es wurden keine neuen Modellaufrufe, Freigaben oder Produkttests durchgeführt.

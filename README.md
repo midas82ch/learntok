@@ -1,8 +1,10 @@
 # LearnTok
 
-[Priorisierte Anforderungen, MVP-Vorschlag und offene Entscheidungen](requirements/README.md)
+[Anforderungen, Umsetzungsstand und offene Nachweise](requirements/README.md)
 
 [Pädagogisches Konzept](paedagogik/konzept.md) · [Methodenkatalog](paedagogik/methoden.md) · [Forschungsgrundlage](paedagogik/evidenz.md)
+
+[Exoscale-Deployment](deployment/README.md) · [Erster Integrationslauf mit der OpenAI-API](deployment/20261226_1534-integrationslauf.md)
 
 ## Leitprinzip
 
@@ -20,10 +22,11 @@ eigenständig tun können.
 Auch Menschen mit geringem oder ohne Einkommen sollen Lernunterstützung erhalten.
 Der Zugang soll unabhängig von Organisationen sein und keine finanziellen Verpflichtungen mit sich bringen.
 
-## Erfolg aus Sicht der Jugendlichen
+## Erfolg aus Sicht der Lernenden
 
-Nach einem halben Jahr sollen Jugendliche sagen können:
-«Ich brauche LearnTok nicht mehr, weil ich meine eigene Lernstrategie gefunden habe.»
+Das Ziel nach einem halben Jahr ist, dass Lernende diesen Satz aus eigener Erfahrung sagen können.
+
+> «Ich brauche LearnTok nicht mehr, weil ich meine eigene Lernstrategie gefunden habe.»
 
 Das zeigt sich zum Beispiel, wenn sie bei einer neuen Aufgabe selbst eine
 Strategie wählen, sie bei Bedarf anpassen oder gezielt um Hilfe bitten.
@@ -42,10 +45,9 @@ beurteilen, ob sie ihrem Ziel näherkommen.
 
 ## Zielgruppe
 
-LearnTok richtet sich an 12- bis 20-Jährige. Im Mittelpunkt stehen Jugendliche
-der Sekundarstufe I (12 bis 16 Jahre). Als mögliche Etappierung prüfen wir,
-zuerst mit dieser Gruppe zu starten und später Jugendliche und junge Erwachsene
-bis 20 Jahre einzubeziehen.
+Die Zielgruppe von LearnTok sind **12- bis 20-Jährige**. Das gilt für das gesamte
+Vorhaben einschliesslich Prototyp, MVP, Pilot und Abnahme.
+Wir berücksichtigen Lernanliegen aus Schule, Lehre, Studium, Beruf, Freizeit und Alltag.
 
 Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brauchen.
 
@@ -53,15 +55,15 @@ Offen ist, welche Fähigkeiten die Lernenden für die selbständige Nutzung brau
 
 LearnTok startet als installierbare Web-App (PWA). Die Lernbegleitung ist
 direkt im Browser nutzbar (LT-002). Eine native App kommt später bei Bedarf
-infrage. Wann das freiwillige Konto für Gerätewechsel sinnvoll ist, bleibt offen.
+infrage.
 
 ## Zugang und Gerätewechsel
 
 Lernende können sofort anonym und ohne Registrierung eine ganze Lerneinheit
 abschliessen (LT-002). LearnTok speichert ausdrücklich bestätigte Erinnerungen
-zu Lernstrategien standardmässig nur auf dem Gerät. Für einen Gerätewechsel
-können Lernende künftig die Synchronisation dieser Erinnerungen über ein
-freiwilliges Benutzerkonto aktivieren.
+zu Lernstrategien standardmässig nur auf dem Gerät. Bereits im MVP können
+Lernende diese Einträge über einen pseudonymen Identifikator ohne Benutzerkonto
+zwischen Geräten und Plattformen synchronisieren (LT-009).
 
 ## Erster Kontakt
 
@@ -71,8 +73,16 @@ sie für dieses Anliegen hilfreich sind.
 
 ## Pädagogische Wissensgrundlage
 
-Wir erarbeiten den Methodenkatalog durch eigene wissenschaftliche
-Literaturrecherche. KI unterstützt uns bei der Suche und Auswertung der Studien.
+Für den Methodenkatalog suchen wir gezielt nach bewährten, etablierten Lernmethoden.
+Ein KI-Agent bewertet die wissenschaftlichen Belege für die jeweilige Zielgruppe und
+das Lernziel. Er hält fest, welche Fragen offenbleiben. Die Projektleitung entscheidet
+im Backend über die Freigabe jeder Fassung.
+
+Die [Methodenverwaltung für M01 und M02](katalog/README.md) ist auf diesem
+Arbeitsplatz über [Methodenkatalog.cmd](Methodenkatalog.cmd) erreichbar.
+Das Backend auf Exoscale trennt Freigaben für fiktive Fälle und für den Einsatz
+mit Lernenden. Vorschau im [hellen Modus](katalog/20261226_1617-terracotta-hell.png) und
+im [dunklen Modus](katalog/20261226_1617-terracotta-dunkel.png).
 
 Der Lernpartner bezieht sein Wissen über Lernstrategien ausschliesslich aus
 einem kuratierten, wissenschaftlich fundierten Methodenkatalog. Jede Empfehlung
@@ -82,39 +92,42 @@ Fehlt eine passende Methode, gibt der Lernpartner keine Methodenempfehlung ab.
 ## Rolle des Lerncoaches
 
 Der Coach verhält sich wie ein Peer, also ein gleichwertiger Lernpartner.
-Auch die Gestaltung und Bedienung der App sollen sich für Jugendliche
+Auch die Gestaltung und Bedienung der App sollen sich für die Lernenden
 wie ein Gespräch auf Augenhöhe anfühlen.
 Um passende Lernstrategien zu finden, stellt er zu Beginn gezielte Fragen.
 Die Lernenden beschreiben, was sie erreichen möchten und was ihnen bisher
 geholfen hat. Ihre Antworten geben die Richtung für Vorschläge des Coaches vor.
-Die Jugendlichen entscheiden selbst, was sie ausprobieren möchten.
+Eine ausdrückliche Bitte um eine Lernmethode genügt für genau einen passenden,
+freigegebenen Vorschlag. Bei «Hilf mir» fragt der Peer erst nach.
+Die Lernenden entscheiden selbst, was sie ausprobieren möchten.
 Der Umgang bleibt in jeder Situation auf Augenhöhe.
 
-Je nach Situation beantwortet der Coach eine Frage, erinnert von sich aus
-an ein Lernvorhaben oder passt seine Unterstützung an den Lernfortschritt an.
+[Dialogablauf und Beispiele](paedagogik/20261226_1539-dialogablauf.md)
+
+Der Coach reagiert im laufenden Gespräch auf das Anliegen und passt
+seine Unterstützung dem Lernfortschritt an.
 Wenn die Lernenden selbständiger werden, kann er seine Hilfe schrittweise reduzieren.
 
-Offen ist, wer entscheidet, wann der Coach von sich aus aktiv wird.
+Ausserhalb des Dialogs verschickt LearnTok keine Erinnerungen an Lernvorhaben,
+Übungstermine oder unterbrochene Sitzungen. Die Lernenden entscheiden selbst,
+wann sie zurückkehren.
 
 ## Fehlende Motivation
 
 Wenn die Motivation fehlt, erkundet der Lernpartner zuerst gemeinsam mit den
-Jugendlichen, was ihnen das Lernen gerade schwer macht. Mit der Zeit sollen
+Lernenden, was ihnen das Lernen gerade schwer macht. Mit der Zeit sollen
 sie solche Hindernisse selbst erkennen und einen passenden nächsten Schritt
 wählen können.
 
 ## Kommunikation
 
-Lernende können schreiben, mit dem Lernpartner sprechen und Bilder oder
-Dokumente hochladen. Sie können diese Möglichkeiten kombinieren, etwa eine
-Aufgabe fotografieren und mündlich erklären, wo sie feststecken.
-Der Lernpartner nutzt die Materialien ausschliesslich zur Wahl einer Lernstrategie.
+Das MVP unterstützt Text und Sprachdialog. Fotos und Dokumente bleiben optional.
 
-### Mehrsprachigkeit
+### Deutsch als einzige Sprache (LT-007)
 
-Lernende wählen die Sprache der Begleitung unabhängig von der Sprache der
-Aufgabe. Sie können während der Sitzung wechseln und am gleichen Punkt
-weiterarbeiten. LearnTok soll möglichst viele Sprachen unterstützen.
+LearnTok verwendet durchgehend Deutsch für die Bedienung, den Textdialog und
+die gesprochene Lernbegleitung. Die Sprache des Lernmaterials ändert daran
+nichts. Das gilt vom ersten Prototyp bis zum Pilot und für den weiteren Betrieb.
 
 ## Grenzen der Unterstützung
 
@@ -129,7 +142,7 @@ zu formulieren. Die Frage beschreibt den bisherigen Versuch und die offene Stell
 
 ## Abschluss jeder Lerneinheit
 
-Am Ende jeder Lerneinheit regt der Lernpartner eine kurze Reflexion an.
+Der Lernpartner lädt situativ zu einer kurzen, freiwilligen Reflexion ein.
 Er fragt zum Beispiel, was geholfen hat, was schwierig war oder was die
 Lernenden beim nächsten Mal anders machen möchten.
 
@@ -142,15 +155,15 @@ hat geringe Priorität. Sie kann Teil der Abschlussreflexion sein, etwa
 ## Gedächtnis des Lernpartners
 
 Der Lernpartner merkt sich über Sitzungen hinweg ausschliesslich, welche
-Lernstrategien Jugendliche ausprobiert haben und wie hilfreich diese für sie
+Lernstrategien die Lernenden ausprobiert haben und wie hilfreich diese für sie
 waren. In späteren Sitzungen greift er diese Erfahrungen wieder auf.
 
 Vor jeder dauerhaften Speicherung zeigt der Lernpartner den genauen Wortlaut
-der vorgeschlagenen Erinnerung. Nur wenn die Jugendlichen diesen einzelnen
+der vorgeschlagenen Erinnerung. Nur wenn die Lernenden diesen einzelnen
 Eintrag ausdrücklich bestätigen, übernimmt er ihn in sein Gedächtnis.
 Bei Ablehnung oder ausbleibender Antwort speichert er den Vorschlag nicht.
 
-Das zentrale Lernziel bleibt «Lernen lernen». Wenn Jugendliche die Vorschläge
+Das zentrale Lernziel bleibt «Lernen lernen». Wenn Lernende die Vorschläge
 der KI mit ihrer eigenen Erfahrung abgleichen, kann sich als Nebeneffekt
 ihre KI-Kompetenz entwickeln.
 
@@ -158,25 +171,28 @@ Sie können jederzeit alle gespeicherten Einträge in verständlicher Sprache ei
 
 ### Lerngedächtnis und Löschung am Sitzungsende (LT-005, LT-006)
 
-Nach jeder Reflexion prüfen die Lernenden mit dem Lernpartner, was sie
+Eine unterbrochene Sitzung kann die berechtigte Person jederzeit am letzten
+gültigen Stand fortsetzen. Auch nach dem Schliessen der App läuft keine Frist.
+
+Bei einem regulären Abschluss prüfen die Lernenden mit dem Lernpartner, was sie
 festhalten möchten. Ein Eintrag beschreibt die Strategie, die Bedingungen
 und die eigene Einschätzung ihrer Wirkung. Jede Änderung erfordert eine
 einzelne Bestätigung.
 
-Danach löscht LearnTok den gesamten Gesprächsverlauf und alle hochgeladenen
+Nach Abschluss oder ausdrücklichem Abbruch löscht LearnTok den gesamten Gesprächsverlauf und alle hochgeladenen
 Dateien der Sitzung, auch wenn niemand einen Eintrag bestätigt hat.
 Für spätere Sitzungen bleiben nur bestätigte Strategieeinträge erhalten.
 
 ## Eltern und Lehrpersonen
 
 Eltern und Lehrpersonen erhalten keinen eigenen Zugang zur Lernbegleitung.
-Die Jugendlichen entscheiden selbst, ob und welche einzelnen Erkenntnisse sie
+Die Lernenden entscheiden selbst, ob und welche einzelnen Erkenntnisse sie
 ausserhalb der App mit ihnen teilen. LearnTok bietet dafür keine integrierte
 Freigabefunktion.
 
 ## Erster Anwendungsfall (LT-001)
 
-Wie findet ein Kind bei den Hausaufgaben selbst einen Einstieg, wenn zu Hause
+Wie finden Lernende bei den Hausaufgaben selbst einen Einstieg, wenn zu Hause
 gerade niemand helfen kann? LearnTok soll kostenlose Lernbegleitung ermöglichen.
 
 ## Arbeiten mit Codex

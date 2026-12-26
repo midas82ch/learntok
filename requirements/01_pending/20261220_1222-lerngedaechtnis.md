@@ -6,16 +6,16 @@ Actual Time: 0 h
 
 ## LT-005 · Eigene Strategien wiederverwenden
 
-Jugendliche bestimmen, was der Peer über Sitzungen hinweg verwenden darf.
+Lernende bestimmen, was der Peer über Sitzungen hinweg verwenden darf.
 
-Priorität im Vorschlag: MVP. Bezug zum Gespräch: F8–10, F15, F23–24.
+Inhaltlich freigegeben für das MVP. Bezug zum Gespräch: F8–10, F15, F23–24.
 Grobe Planungsschätzung für die beiden Aufgaben.
 
 ## Acceptance Criteria
 
-- [ ] LT-005.1 · Bei jedem Abschluss wird gemeinsam geprüft, ob eine Strategie, ihre Bedingungen und die selbst eingeschätzte Wirkung festgehalten werden sollen.
+- [ ] LT-005.1 · Bei regulärem Abschluss im persönlichen Modus wird gemeinsam geprüft, ob eine Strategie, ihre Bedingungen und die selbst eingeschätzte Wirkung festgehalten werden sollen. Im Gastmodus und bei ausdrücklichem Abbruch wird kein neuer Eintrag gespeichert.
 - [ ] LT-005.2 · Jeder neue oder geänderte Eintrag wird im Wortlaut einzeln bestätigt. Ablehnung oder Schweigen lassen den bisherigen Stand unverändert.
-- [ ] LT-005.3 · Bestätigte Einträge sind jederzeit verständlich einsehbar und beim nächsten Start lokal nutzbar. Keine Aufgabeninhalte, persönlichen Profile oder Freigaben für Eltern und Schule.
+- [ ] LT-005.3 · Im persönlichen Modus kann die berechtigte Person bestätigte Einträge jederzeit einsehen, einzeln löschen und beim nächsten Start lokal nutzen. Keine Aufgabeninhalte, persönlichen Profile oder Freigaben für Eltern und Schule.
 
 ## Dependencies
 
@@ -39,7 +39,7 @@ Dependencies: LT-004
 
 #### Results
 
-Offen. Entwurf ausstehend.
+Die [Einzelbestätigung](../../paedagogik/20261226_1539-dialogablauf.md#zustimmung-und-freigabe) ist als Regel beschrieben. Die lokale Ansicht, die geschützte Ablage und die Bedienung beim Ändern und Löschen fehlen. Der Stand einer unterbrochenen Sitzung gehört zu LT-006. Eine freiwillige Synchronisation gehört zu LT-009. Der bestehende SQLite-Katalog enthält keine Lernerfahrungen.
 
 ### Task 2: Prüfung und Nachweis
 Status: PENDING
@@ -53,7 +53,7 @@ Dependencies: Task 1
 
 #### Results
 
-Offen. Vorher-Nachher-Vergleich über zwei Sitzungen, einschliesslich Ablehnung einer Änderung.
+Offen. [D07](../../paedagogik/20261226_1539-dialogablauf.md#nachweise-für-die-abnahme) für LT-005.1–3 über zwei Sitzungen prüfen. Eine von zwei Strategien bestätigen, die andere ablehnen. Schweigen, abgelehnte Änderung, Einzellöschung und Gastmodus getrennt beobachten. Eine bestätigte Strategie ersetzt keine aktuelle Methodenfreigabe und keine Zustimmung.
 
 ## Task Summary
 
